@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>KPTM Interactive Wayfinding Map — Level 4 &amp; Level 5</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          boxShadow: {
+            floating: "0 12px 36px -8px rgba(15, 23, 42, 0.14), 0 4px 12px -2px rgba(15, 23, 42, 0.06)",
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="h-screen w-screen overflow-hidden bg-slate-100 text-slate-900 select-none antialiased">
+  <div class="relative h-full w-full overflow-hidden">
+
+    <!-- full-bleed interactive map canvas -->
+    <div
+      id="map-viewport"
+      class="map-canvas-bg relative h-full w-full cursor-grab overflow-hidden active:cursor-grabbing"
+    >
+      <div
+        id="map-stage"
+        class="flex h-full w-full items-center justify-center md:pl-[396px] md:pr-20"
+      >
+        <svg
+          id="floor-map"
+          viewBox="0 0 1000 650"
+          preserveAspectRatio="xMidYMid meet"
+          class="h-full max-h-[92vh] w-full max-w-[1180px] origin-center will-change-transform"
+          role="img"
+          aria-label="KPTM Level 4 and Level 5 interactive architectural floor plan"
+        >
+          <defs>
+            <filter id="building-shadow" x="-5%" y="-5%" width="110%" height="112%">
+              <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.10" />
+            </filter>
+            <filter id="route-glow" x="-20%" y="-20%" width="140%" height="140%">
+              <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#2563eb" flood-opacity="0.38" />
+            </filter>
+          </defs>
+
+          <!-- level 4 architectural base (1:1 traced) -->
+          <g id="floor-4-base">
+            <polygon
+              points="54,88 240,88 240,82 668,82 668,94 946,94 946,584 256,584 256,576 28,576 28,278 48,278 48,236 44,236 44,204 54,204"
+              class="map-building"
+              filter="url(#building-shadow)"
+            />
+
+            <!-- corridors & gaps (1:1 matching level 4 photo) -->
+            <!-- west vertical corridor (hr <-> dewan bunga raya) -->
+            <rect x="240" y="82" width="32" height="243" class="map-corridor" />
+            <!-- staff lounge south foyer -->
+            <rect x="418" y="276" width="66" height="49" class="map-corridor" />
+            <!-- dewan mawar <-> pemandu/stor corridor -->
+            <rect x="638" y="82" width="30" height="243" class="map-corridor" />
+            <!-- main central loop corridors -->
+            <rect x="242" y="325" width="494" height="23" class="map-corridor" />
+            <rect x="242" y="325" width="20" height="135" class="map-corridor" />
+            <rect x="715" y="325" width="21" height="135" class="map-corridor" />
+            <rect x="242" y="438" width="494" height="22" class="map-corridor" />
+            <!-- gap between stor (x=718) and right lift lobby (x=748) leading up to surau (f) & (m) -->
+            <rect x="718" y="252" width="30" height="96" class="map-corridor" />
+            <rect x="718" y="252" width="140" height="18" class="map-corridor" />
+            <rect x="786" y="200" width="72" height="68" class="map-corridor" />
+            <!-- left lift lobby -> a2 corridor -->
+            <rect x="104" y="356" width="158" height="22" class="map-corridor" />
+            <!-- right lift lobby lower corridor (to b2) -->
+            <rect x="736" y="372" width="138" height="22" class="map-corridor" />
+            <!-- b1 exit corridor (between stor pusat & gym) -->
+            <rect x="538" y="460" width="18" height="124" class="map-corridor" />
+
+            <!-- left toilets & lift lobby -->
+            <rect x="28" y="278" width="76" height="96" class="utility-box" />
+            <line x1="28" y1="310" x2="104" y2="310" class="detail-line" />
+            <line x1="28" y1="342" x2="104" y2="342" class="detail-line" />
+            <text x="66" y="329" text-anchor="middle" class="utility-label">TOILET</text>
+
+            <rect x="104" y="266" width="136" height="90" class="lobby-box" />
+            <text x="172" y="286" text-anchor="middle" class="lobby-title">LIFT LOBBY</text>
+            <rect x="112" y="298" width="34" height="50" class="shaft-box" />
+            <line x1="112" y1="298" x2="146" y2="348" class="shaft-x" />
+            <line x1="146" y1="298" x2="112" y2="348" class="shaft-x" />
+            <text x="129" y="321" text-anchor="middle" class="shaft-label">LIFT</text>
+            <text x="129" y="331" text-anchor="middle" class="shaft-label">BOMBA</text>
+
+            <rect x="152" y="306" width="40" height="42" class="shaft-box" />
+            <line x1="152" y1="306" x2="192" y2="348" class="shaft-x" />
+            <line x1="192" y1="306" x2="152" y2="348" class="shaft-x" />
+            <text x="172" y="330" text-anchor="middle" class="shaft-label">LIFT</text>
+
+            <rect x="196" y="306" width="38" height="42" class="shaft-box" />
+            <line x1="196" y1="306" x2="234" y2="348" class="shaft-x" />
+            <line x1="234" y1="306" x2="196" y2="348" class="shaft-x" />
+            <text x="215" y="330" text-anchor="middle" class="shaft-label">LIFT</text>
+
+            <!-- unlabeled service room below a2 corridor -->
+            <rect x="124" y="380" width="118" height="78" class="utility-box" />
+
+            <!-- right lift lobby & toilets (starts at x=748, leaving clear gap from stor at x=718) -->
+            <rect x="748" y="268" width="126" height="104" class="lobby-box" />
+            <text x="811" y="288" text-anchor="middle" class="lobby-title">LIFT LOBBY</text>
+            <rect x="754" y="314" width="36" height="46" class="shaft-box" />
+            <line x1="754" y1="314" x2="790" y2="360" class="shaft-x" />
+            <line x1="790" y1="314" x2="754" y2="360" class="shaft-x" />
+            <text x="772" y="340" text-anchor="middle" class="shaft-label">LIFT</text>
+
+            <rect x="794" y="314" width="36" height="46" class="shaft-box" />
+            <line x1="794" y1="314" x2="830" y2="360" class="shaft-x" />
+            <line x1="830" y1="314" x2="794" y2="360" class="shaft-x" />
+            <text x="812" y="340" text-anchor="middle" class="shaft-label">LIFT</text>
+
+            <rect x="834" y="322" width="36" height="46" class="shaft-box" />
+            <text x="852" y="342" text-anchor="middle" class="shaft-label">LIFT</text>
+            <text x="852" y="352" text-anchor="middle" class="shaft-label">BOMBA</text>
+            <text x="812" y="386" text-anchor="middle" class="lobby-sub">LIFT LOBBY</text>
+
+            <rect x="874" y="250" width="72" height="144" class="utility-box" />
+            <line x1="874" y1="298" x2="946" y2="298" class="detail-line" />
+            <line x1="874" y1="346" x2="946" y2="346" class="detail-line" />
+            <text x="910" y="325" text-anchor="middle" class="utility-label">TOILET</text>
+
+            <!-- staircases & exit badges -->
+            <g class="stairs-group">
+              <rect x="330" y="36" width="110" height="46" class="stairs-box" />
+              <line x1="348" y1="36" x2="348" y2="82" class="stair-tread" />
+              <line x1="362" y1="36" x2="362" y2="82" class="stair-tread" />
+              <line x1="376" y1="36" x2="376" y2="82" class="stair-tread" />
+              <line x1="390" y1="36" x2="390" y2="82" class="stair-tread" />
+              <line x1="404" y1="36" x2="404" y2="82" class="stair-tread" />
+              <rect x="360" y="10" width="52" height="22" rx="11" class="exit-box" />
+              <text x="386" y="24" text-anchor="middle" class="exit-label">A1 EXIT</text>
+
+              <rect x="28" y="418" width="96" height="42" class="stairs-box" />
+              <line x1="42" y1="418" x2="42" y2="460" class="stair-tread" />
+              <line x1="56" y1="418" x2="56" y2="460" class="stair-tread" />
+              <line x1="70" y1="418" x2="70" y2="460" class="stair-tread" />
+              <line x1="84" y1="418" x2="84" y2="460" class="stair-tread" />
+              <line x1="98" y1="418" x2="98" y2="460" class="stair-tread" />
+              <rect x="28" y="388" width="52" height="22" rx="11" class="exit-box" />
+              <text x="54" y="402" text-anchor="middle" class="exit-label">A2 EXIT</text>
+
+              <rect x="538" y="584" width="86" height="44" class="stairs-box" />
+              <line x1="552" y1="584" x2="552" y2="628" class="stair-tread" />
+              <line x1="566" y1="584" x2="566" y2="628" class="stair-tread" />
+              <line x1="580" y1="584" x2="580" y2="628" class="stair-tread" />
+              <line x1="594" y1="584" x2="594" y2="628" class="stair-tread" />
+              <line x1="608" y1="584" x2="608" y2="628" class="stair-tread" />
+              <rect x="556" y="628" width="52" height="20" rx="10" class="exit-box" />
+              <text x="582" y="641" text-anchor="middle" class="exit-label">B1 EXIT</text>
+
+              <rect x="858" y="200" width="88" height="50" class="stairs-box" />
+              <line x1="874" y1="200" x2="874" y2="250" class="stair-tread" />
+              <line x1="888" y1="200" x2="888" y2="250" class="stair-tread" />
+              <line x1="902" y1="200" x2="902" y2="250" class="stair-tread" />
+              <line x1="916" y1="200" x2="916" y2="250" class="stair-tread" />
+              <rect x="894" y="256" width="52" height="22" rx="11" class="exit-box" />
+              <text x="920" y="270" text-anchor="middle" class="exit-label">B2 EXIT</text>
+            </g>
+          </g>
+
+          <!-- level 5 architectural base (1:1 traced) -->
+          <g id="floor-5-base" class="hidden">
+            <polygon
+              points="72,92 208,92 208,82 452,82 452,30 556,30 556,92 866,92 866,100 946,100 946,584 552,584 552,632 446,632 446,580 320,580 320,574 56,574 56,280 68,280 68,204 72,204"
+              class="map-building"
+              filter="url(#building-shadow)"
+            />
+
+            <!-- corridors & gaps (1:1 matching level 5 photo) -->
+            <!-- main central loop corridors -->
+            <rect x="262" y="204" width="16" height="258" class="map-corridor" />
+            <rect x="200" y="204" width="542" height="22" class="map-corridor" />
+            <rect x="726" y="206" width="16" height="256" class="map-corridor" />
+            <rect x="262" y="444" width="480" height="18" class="map-corridor" />
+            <!-- a1 vertical corridor -->
+            <rect x="404" y="82" width="16" height="124" class="map-corridor" />
+            <!-- central vertical corridor (rafflesia <-> jab. kewangan) -->
+            <rect x="482" y="226" width="20" height="218" class="map-corridor" />
+            <!-- left lift lobby -> a2 corridor -->
+            <rect x="126" y="364" width="152" height="32" class="map-corridor" />
+            <!-- right lift lobby top foyer (to b2) & bottom lobby corridor -->
+            <rect x="742" y="206" width="130" height="64" class="map-corridor" />
+            <rect x="742" y="376" width="130" height="36" class="map-corridor" />
+            <rect x="742" y="412" width="30" height="50" class="map-corridor" />
+            <!-- b1 exit vertical corridor -->
+            <rect x="570" y="462" width="18" height="122" class="map-corridor" />
+
+            <!-- left existing toilets & lift lobby -->
+            <rect x="56" y="280" width="70" height="98" class="utility-box" />
+            <line x1="56" y1="312" x2="126" y2="312" class="detail-line" />
+            <line x1="56" y1="344" x2="126" y2="344" class="detail-line" />
+            <text x="91" y="325" text-anchor="middle" class="utility-label">EXISTING</text>
+            <text x="91" y="336" text-anchor="middle" class="utility-label">TOILET</text>
+
+            <rect x="126" y="264" width="136" height="100" class="lobby-box" />
+            <text x="194" y="284" text-anchor="middle" class="lobby-title">EXISTING LIFT LOBBY</text>
+            <rect x="134" y="296" width="34" height="54" class="shaft-box" />
+            <line x1="134" y1="296" x2="168" y2="350" class="shaft-x" />
+            <line x1="168" y1="296" x2="134" y2="350" class="shaft-x" />
+            <text x="151" y="320" text-anchor="middle" class="shaft-label">LIFT</text>
+            <text x="151" y="330" text-anchor="middle" class="shaft-label">BOMBA</text>
+
+            <rect x="174" y="308" width="40" height="42" class="shaft-box" />
+            <line x1="174" y1="308" x2="214" y2="350" class="shaft-x" />
+            <line x1="214" y1="308" x2="174" y2="350" class="shaft-x" />
+            <text x="194" y="332" text-anchor="middle" class="shaft-label">LIFT</text>
+
+            <rect x="218" y="308" width="38" height="42" class="shaft-box" />
+            <line x1="218" y1="308" x2="256" y2="350" class="shaft-x" />
+            <line x1="256" y1="308" x2="218" y2="350" class="shaft-x" />
+            <text x="237" y="332" text-anchor="middle" class="shaft-label">LIFT</text>
+            <text x="196" y="382" text-anchor="middle" class="lobby-sub">EXISTING LOBBY</text>
+
+            <!-- right lift lobby & existing toilets -->
+            <rect x="742" y="270" width="130" height="106" class="lobby-box" />
+            <text x="807" y="290" text-anchor="middle" class="lobby-title">LIFT LOBBY</text>
+            <rect x="748" y="316" width="38" height="48" class="shaft-box" />
+            <line x1="748" y1="316" x2="786" y2="364" class="shaft-x" />
+            <line x1="786" y1="316" x2="748" y2="364" class="shaft-x" />
+            <text x="767" y="343" text-anchor="middle" class="shaft-label">LIFT</text>
+
+            <rect x="790" y="316" width="38" height="48" class="shaft-box" />
+            <line x1="790" y1="316" x2="828" y2="364" class="shaft-x" />
+            <line x1="828" y1="316" x2="790" y2="364" class="shaft-x" />
+            <text x="809" y="343" text-anchor="middle" class="shaft-label">LIFT</text>
+
+            <rect x="832" y="324" width="36" height="46" class="shaft-box" />
+            <text x="850" y="344" text-anchor="middle" class="shaft-label">LIFT</text>
+            <text x="850" y="354" text-anchor="middle" class="shaft-label">BOMBA</text>
+            <text x="807" y="394" text-anchor="middle" class="lobby-sub">LOBBY</text>
+
+            <rect x="872" y="258" width="74" height="134" class="utility-box" />
+            <line x1="872" y1="302" x2="946" y2="302" class="detail-line" />
+            <line x1="872" y1="348" x2="946" y2="348" class="detail-line" />
+            <text x="909" y="322" text-anchor="middle" class="utility-label">EXISTING</text>
+            <text x="909" y="333" text-anchor="middle" class="utility-label">TOILET</text>
+
+            <!-- staircases & exit badges -->
+            <g class="stairs-group">
+              <rect x="344" y="36" width="108" height="46" class="stairs-box" />
+              <line x1="362" y1="36" x2="362" y2="82" class="stair-tread" />
+              <line x1="376" y1="36" x2="376" y2="82" class="stair-tread" />
+              <line x1="390" y1="36" x2="390" y2="82" class="stair-tread" />
+              <line x1="404" y1="36" x2="404" y2="82" class="stair-tread" />
+              <line x1="418" y1="36" x2="418" y2="82" class="stair-tread" />
+              <rect x="372" y="10" width="52" height="22" rx="11" class="exit-box" />
+              <text x="398" y="24" text-anchor="middle" class="exit-label">A1 EXIT</text>
+
+              <rect x="56" y="414" width="84" height="46" class="stairs-box" />
+              <line x1="70" y1="414" x2="70" y2="460" class="stair-tread" />
+              <line x1="84" y1="414" x2="84" y2="460" class="stair-tread" />
+              <line x1="98" y1="414" x2="98" y2="460" class="stair-tread" />
+              <line x1="112" y1="414" x2="112" y2="460" class="stair-tread" />
+              <rect x="30" y="384" width="52" height="22" rx="11" class="exit-box" />
+              <text x="56" y="398" text-anchor="middle" class="exit-label">A2 EXIT</text>
+
+              <rect x="554" y="584" width="90" height="46" class="stairs-box" />
+              <line x1="568" y1="584" x2="568" y2="630" class="stair-tread" />
+              <line x1="582" y1="584" x2="582" y2="630" class="stair-tread" />
+              <line x1="596" y1="584" x2="596" y2="630" class="stair-tread" />
+              <line x1="610" y1="584" x2="610" y2="630" class="stair-tread" />
+              <line x1="624" y1="584" x2="624" y2="630" class="stair-tread" />
+              <rect x="573" y="630" width="52" height="19" rx="9.5" class="exit-box" />
+              <text x="599" y="642.5" text-anchor="middle" class="exit-label">B1 EXIT</text>
+
+              <rect x="866" y="206" width="80" height="52" class="stairs-box" />
+              <line x1="882" y1="206" x2="882" y2="258" class="stair-tread" />
+              <line x1="896" y1="206" x2="896" y2="258" class="stair-tread" />
+              <line x1="910" y1="206" x2="910" y2="258" class="stair-tread" />
+              <line x1="924" y1="206" x2="924" y2="258" class="stair-tread" />
+              <rect x="894" y="264" width="52" height="22" rx="11" class="exit-box" />
+              <text x="920" y="278" text-anchor="middle" class="exit-label">B2 EXIT</text>
+            </g>
+          </g>
+
+          <!-- dynamic lots layer -->
+          <g id="lots-layer"></g>
+
+          <!-- kiosk "you are here" beacon (level 4 left lift lobby) -->
+          <g id="entrance-marker">
+            <circle cx="232" cy="336" r="14" class="kiosk-radar" />
+            <circle cx="232" cy="336" r="6" class="kiosk-dot" />
+            <rect x="188" y="305" width="88" height="17" rx="8.5" class="kiosk-tag-bg" />
+            <text x="232" y="316.5" text-anchor="middle" class="kiosk-label">YOU ARE HERE</text>
+          </g>
+
+          <!-- dynamic waypoint route layer -->
+          <g id="route-layer" filter="url(#route-glow)">
+            <path id="route-path-bg" d="" class="route-line-bg hidden" />
+            <path id="route-path" d="" class="route-line hidden" />
+            <path id="route-path-flow" d="" class="route-line-flow hidden" />
+            <circle id="route-start" cx="0" cy="0" r="6" class="route-pin-start hidden" />
+            <g id="route-end-group" class="hidden">
+              <circle id="route-end-pulse" cx="0" cy="0" r="14" class="route-pin-pulse" />
+              <circle id="route-end" cx="0" cy="0" r="7.5" class="route-pin-end" />
+            </g>
+            <!-- animated directional traveler marker -->
+            <g id="route-traveler" class="hidden" pointer-events="none">
+              <circle cx="0" cy="0" r="7.5" class="route-traveler-halo" />
+              <polygon points="7,0 -5,-4.5 -2.5,0 -5,4.5" class="route-traveler-arrow" />
+            </g>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <!-- floating top-center route status pill -->
+    <div
+      id="route-banner"
+      class="pointer-events-none fixed left-0 right-0 top-4 z-20 hidden justify-center px-4 md:pl-[396px] md:pr-20"
+    >
+      <div class="pointer-events-auto flex items-center gap-3 rounded-full border border-slate-200 bg-white/95 px-4 py-2 shadow-floating backdrop-blur-md">
+        <span class="h-2.5 w-2.5 rounded-full bg-blue-600"></span>
+        <span id="route-banner-text" class="text-sm font-semibold text-slate-800"></span>
+        <button
+          id="route-step-btn"
+          type="button"
+          class="hidden rounded-full bg-slate-900 px-3.5 py-1 text-xs font-semibold text-white transition hover:bg-slate-800 active:scale-95"
+        ></button>
+      </div>
+    </div>
+
+    <!-- floating left directory & navigation panel -->
+    <aside
+      class="fixed bottom-3 left-3 right-3 z-30 flex max-h-[46vh] flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white/95 shadow-floating backdrop-blur-md md:bottom-4 md:left-4 md:right-auto md:top-4 md:max-h-none md:w-[372px]"
+    >
+      <!-- search + filters (hidden when detail drawer is active) -->
+      <div id="directory-controls" class="flex flex-col gap-3 border-b border-slate-100 bg-white px-4 py-3.5">
+        <div class="relative">
+          <svg class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+          </svg>
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Where would you like to go? (e.g. L4-10, Surau)"
+            autocomplete="off"
+            class="w-full select-text rounded-xl border border-slate-200 bg-slate-50 py-2.5 pl-10 pr-9 text-sm font-medium text-slate-900 placeholder:text-slate-400 focus:border-blue-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600/20"
+          />
+          <button
+            id="clear-search-btn"
+            type="button"
+            aria-label="Clear search"
+            class="hidden absolute right-2.5 top-1/2 flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full bg-slate-200 text-sm font-bold text-slate-600 hover:bg-slate-300"
+          >&times;</button>
+        </div>
+
+        <!-- floor filter pills -->
+        <div id="floor-filter" class="flex gap-1.5" role="tablist" aria-label="Filter by floor"></div>
+
+        <!-- quick category chips -->
+        <div id="category-chips" class="no-scrollbar flex gap-1.5 overflow-x-auto pb-0.5"></div>
+      </div>
+
+      <!-- results count -->
+      <div id="results-count" class="flex items-center justify-between bg-slate-50 px-4 py-2 text-[11px] font-semibold uppercase tracking-wider text-slate-500"></div>
+
+      <!-- directory list -->
+      <div id="lot-list" class="custom-scrollbar flex-1 space-y-2 overflow-y-auto px-3.5 py-2.5" aria-live="polite"></div>
+
+      <!-- selected lot detail & directions view -->
+      <section id="lot-detail" class="custom-scrollbar hidden flex-1 flex-col overflow-y-auto" aria-live="polite">
+        <!-- hero image or clean top bar -->
+        <div class="relative">
+          <div id="detail-image-wrap" class="hidden h-40 w-full overflow-hidden bg-slate-100">
+            <img id="detail-image" src="" alt="" class="h-full w-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-black/25"></div>
+          </div>
+
+          <div id="detail-top-bar" class="flex items-center justify-between px-4 py-3">
+            <button
+              id="back-to-list-btn"
+              type="button"
+              class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white/95 px-3 py-1.5 text-xs font-bold text-slate-800 shadow-sm backdrop-blur transition hover:bg-white active:scale-95"
+            >
+              <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+              </svg>
+              Directory
+            </button>
+            <span id="detail-floor-badge" class="rounded-full bg-slate-900 px-3 py-1 text-xs font-bold text-white shadow-sm"></span>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-4 px-4 pb-5 pt-2">
+          <!-- title & meta -->
+          <div>
+            <div class="mb-1.5 flex items-center gap-2">
+              <span id="detail-lot-number" class="rounded-md bg-blue-50 px-2 py-0.5 text-xs font-extrabold text-blue-600"></span>
+              <span id="detail-category" class="text-xs font-semibold text-slate-500"></span>
+            </div>
+            <h2 id="detail-name" class="text-xl font-extrabold leading-tight text-slate-900"></h2>
+            <p id="detail-description" class="mt-1.5 text-xs leading-relaxed text-slate-500"></p>
+          </div>
+
+          <!-- from -> to directions card -->
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-3.5">
+            <div class="mb-2.5 flex items-center justify-between">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Directions</span>
+            </div>
+
+            <div class="flex items-stretch gap-3">
+              <div class="flex flex-col items-center py-1">
+                <span class="h-2.5 w-2.5 rounded-full bg-blue-600 ring-4 ring-blue-100"></span>
+                <span class="my-1 w-0.5 flex-1 border-l-2 border-dashed border-slate-300"></span>
+                <span class="h-2.5 w-2.5 rounded-full bg-slate-900 ring-4 ring-slate-200"></span>
+              </div>
+              <div class="flex flex-1 flex-col gap-2.5 text-xs">
+                <div>
+                  <p class="font-bold text-slate-800">Lift Lobby (You Are Here)</p>
+                  <p class="text-[11px] text-slate-500">Level 4 • West Wing Entrance</p>
+                </div>
+                <div>
+                  <p id="route-dest-name" class="font-bold text-slate-900"></p>
+                  <p id="route-dest-sub" class="text-[11px] text-slate-500"></p>
+                </div>
+              </div>
+            </div>
+
+            <!-- interactive floor steps -->
+            <div id="route-steps" class="mt-3 space-y-1.5 border-t border-slate-200 pt-3"></div>
+          </div>
+
+          <!-- lot details (opening hours & phone) -->
+          <dl id="detail-meta-card" class="space-y-2.5 rounded-2xl border border-slate-200 bg-white p-3.5 text-xs">
+            <div id="detail-hours-row" class="hidden flex items-start gap-2.5">
+              <svg class="mt-0.5 h-4 w-4 shrink-0 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <div>
+                <dt class="font-bold text-slate-700">Operating Hours</dt>
+                <dd id="detail-hours" class="text-slate-500"></dd>
+              </div>
+            </div>
+            <div id="detail-phone-row" class="hidden flex items-start gap-2.5">
+              <svg class="mt-0.5 h-4 w-4 shrink-0 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+              <div>
+                <dt class="font-bold text-slate-700">Telephone</dt>
+                <dd id="detail-phone" class="font-medium text-slate-600"></dd>
+              </div>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </aside>
+
+    <!-- floating right control column (reset top, floor mid, zoom bottom) -->
+    <div class="pointer-events-none fixed bottom-4 right-4 top-4 z-20 flex flex-col items-center justify-between gap-3">
+      <!-- top: reset button -->
+      <div class="pointer-events-auto rounded-2xl border border-slate-200 bg-white/95 p-1.5 shadow-floating backdrop-blur-md">
+        <button
+          id="reset-btn"
+          type="button"
+          title="Reset Kiosk"
+          class="flex h-12 w-12 flex-col items-center justify-center gap-0.5 rounded-xl text-slate-700 transition hover:bg-slate-100 hover:text-blue-600 active:scale-95"
+        >
+          <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+          </svg>
+          <span class="text-[9px] font-bold uppercase tracking-wide">Reset</span>
+        </button>
+      </div>
+
+      <!-- middle: vertical floor selector -->
+      <div
+        id="floor-switcher"
+        role="tablist"
+        aria-label="Select floor level"
+        class="pointer-events-auto flex flex-col gap-1.5 rounded-2xl border border-slate-200 bg-white/95 p-1.5 shadow-floating backdrop-blur-md"
+      ></div>
+
+      <!-- bottom: zoom & recenter controls -->
+      <div class="pointer-events-auto hidden flex-col gap-1.5 rounded-2xl border border-slate-200 bg-white/95 p-1.5 shadow-floating backdrop-blur-md md:flex">
+        <button
+          id="zoom-in-btn"
+          type="button"
+          title="Zoom In"
+          class="flex h-12 w-12 items-center justify-center rounded-xl text-lg font-bold text-slate-700 transition hover:bg-slate-100 active:scale-95"
+        >+</button>
+        <button
+          id="zoom-out-btn"
+          type="button"
+          title="Zoom Out"
+          class="flex h-12 w-12 items-center justify-center rounded-xl text-lg font-bold text-slate-700 transition hover:bg-slate-100 active:scale-95"
+        >&minus;</button>
+        <div class="mx-2 h-px bg-slate-200"></div>
+        <button
+          id="zoom-reset-btn"
+          type="button"
+          title="Recenter Map"
+          class="flex h-12 w-12 items-center justify-center rounded-xl text-slate-600 transition hover:bg-slate-100 active:scale-95"
+        >
+          <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v3m0 12v3m9-9h-3M6 12H3m15.364 0a6.364 6.364 0 11-12.728 0 6.364 6.364 0 0112.728 0z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- floating bottom legend pill -->
+    <div class="pointer-events-none fixed bottom-4 left-[404px] z-20 hidden items-center gap-4 rounded-full border border-slate-200 bg-white/90 px-4 py-2 text-[11px] font-semibold text-slate-600 shadow-sm backdrop-blur md:flex">
+      <span class="flex items-center gap-1.5"><i class="inline-block h-2.5 w-2.5 rounded-full bg-blue-600"></i>You Are Here</span>
+      <span class="flex items-center gap-1.5"><i class="inline-block h-2.5 w-2.5 rounded-full bg-slate-200"></i>Walkway</span>
+      <span class="flex items-center gap-1.5"><i class="inline-block h-2.5 w-2.5 rounded-full bg-[#d9c2dc]"></i>Stairs / Exit</span>
+      <span class="flex items-center gap-1.5"><i class="inline-block h-2.5 w-2.5 rounded-full bg-blue-600"></i>Route</span>
+    </div>
+
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

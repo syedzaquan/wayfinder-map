@@ -1,0 +1,8491 @@
+{
+  "buildingName": "KPTM — Kolej Poly-Tech MARA (Level 4 & 5)",
+  "kioskFloor": 4,
+  "floors": [
+    {
+      "id": 4,
+      "label": "Level 4",
+      "shortLabel": "L4"
+    },
+    {
+      "id": 5,
+      "label": "Level 5",
+      "shortLabel": "L5"
+    }
+  ],
+  "lots": [
+    {
+      "id": "l4-01",
+      "lotNumber": "L4-01",
+      "name": "PENGARAH KANAN",
+      "category": "Sumber Manusia (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Pejabat Pengarah Kanan (Sumber Manusia)",
+      "mapShape": {
+        "type": "rect",
+        "x": 54,
+        "y": 88,
+        "width": 80,
+        "height": 50
+      },
+      "labelPos": {
+        "x": 94.0,
+        "y": 113.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            254,
+            336
+          ],
+          [
+            254,
+            178
+          ],
+          [
+            116,
+            178
+          ],
+          [
+            116,
+            138
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 116,
+          "y": 138,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l4-02",
+      "lotNumber": "L4-02",
+      "name": "KPP",
+      "category": "Sumber Manusia (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik KPP (Sumber Manusia - West)",
+      "mapShape": {
+        "type": "rect",
+        "x": 134,
+        "y": 88,
+        "width": 32,
+        "height": 50
+      },
+      "labelPos": {
+        "x": 150.0,
+        "y": 113.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            254,
+            336
+          ],
+          [
+            254,
+            178
+          ],
+          [
+            146,
+            178
+          ],
+          [
+            146,
+            138
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 146,
+          "y": 138,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-03",
+      "lotNumber": "L4-03",
+      "name": "KPP",
+      "category": "Sumber Manusia (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik KPP (Sumber Manusia - East)",
+      "mapShape": {
+        "type": "rect",
+        "x": 166,
+        "y": 88,
+        "width": 30,
+        "height": 50
+      },
+      "labelPos": {
+        "x": 181.0,
+        "y": 113.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            254,
+            336
+          ],
+          [
+            254,
+            178
+          ],
+          [
+            178,
+            178
+          ],
+          [
+            178,
+            138
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 178,
+          "y": 138,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-04",
+      "lotNumber": "L4-04",
+      "name": "B. BINCANG",
+      "category": "Sumber Manusia (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Bincang (Sumber Manusia)",
+      "mapShape": {
+        "type": "rect",
+        "x": 196,
+        "y": 88,
+        "width": 44,
+        "height": 50
+      },
+      "labelPos": {
+        "x": 218.0,
+        "y": 113.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            254,
+            336
+          ],
+          [
+            254,
+            178
+          ],
+          [
+            208,
+            178
+          ],
+          [
+            208,
+            138
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 208,
+          "y": 138,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l4-05",
+      "lotNumber": "L4-05",
+      "name": "S.U",
+      "category": "Sumber Manusia (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Setiausaha (Sumber Manusia)",
+      "mapShape": {
+        "type": "rect",
+        "x": 54,
+        "y": 138,
+        "width": 46,
+        "height": 30
+      },
+      "labelPos": {
+        "x": 77.0,
+        "y": 153.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            254,
+            336
+          ],
+          [
+            254,
+            178
+          ],
+          [
+            122,
+            178
+          ],
+          [
+            122,
+            152
+          ],
+          [
+            100,
+            152
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 100,
+          "y": 152,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-06",
+      "lotNumber": "L4-06",
+      "name": "B. FAIL",
+      "category": "Sumber Manusia (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Fail (Sumber Manusia - West)",
+      "mapShape": {
+        "type": "rect",
+        "x": 54,
+        "y": 168,
+        "width": 46,
+        "height": 36
+      },
+      "labelPos": {
+        "x": 77.0,
+        "y": 186.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            254,
+            336
+          ],
+          [
+            254,
+            178
+          ],
+          [
+            122,
+            178
+          ],
+          [
+            122,
+            186
+          ],
+          [
+            100,
+            186
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 100,
+          "y": 186,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-07",
+      "lotNumber": "L4-07",
+      "name": "PEJABAT SUMBER MANUSIA",
+      "category": "Sumber Manusia (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "+60 3-9285 6001",
+      "image": "",
+      "description": "Pejabat Sumber Manusia (Human Resources Office)",
+      "mapShape": {
+        "type": "polygon",
+        "points": [
+          [
+            100,
+            138
+          ],
+          [
+            240,
+            138
+          ],
+          [
+            240,
+            236
+          ],
+          [
+            44,
+            236
+          ],
+          [
+            44,
+            204
+          ],
+          [
+            100,
+            204
+          ]
+        ]
+      },
+      "labelPos": {
+        "x": 168,
+        "y": 186
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            254,
+            336
+          ],
+          [
+            254,
+            178
+          ],
+          [
+            240,
+            178
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 240,
+          "y": 178,
+          "width": 22
+        },
+        {
+          "x": 132,
+          "y": 236,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l4-08",
+      "lotNumber": "L4-08",
+      "name": "B. FAIL",
+      "category": "Sumber Manusia (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Fail (Sumber Manusia - South-West)",
+      "mapShape": {
+        "type": "rect",
+        "x": 48,
+        "y": 236,
+        "width": 56,
+        "height": 42
+      },
+      "labelPos": {
+        "x": 76.0,
+        "y": 257.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            232,
+            266
+          ],
+          [
+            116,
+            266
+          ],
+          [
+            116,
+            256
+          ],
+          [
+            104,
+            256
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 104,
+          "y": 256,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l4-09",
+      "lotNumber": "L4-09",
+      "name": "B. FAIL",
+      "category": "Sumber Manusia (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Fail (Above Lift Lobby)",
+      "mapShape": {
+        "type": "rect",
+        "x": 154,
+        "y": 236,
+        "width": 86,
+        "height": 30
+      },
+      "labelPos": {
+        "x": 197.0,
+        "y": 251.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            232,
+            266
+          ],
+          [
+            146,
+            266
+          ],
+          [
+            146,
+            251
+          ],
+          [
+            154,
+            251
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 154,
+          "y": 251,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-10",
+      "lotNumber": "L4-10",
+      "name": "DEWAN BUNGA RAYA",
+      "category": "Dewan (Level 4)",
+      "floor": 4,
+      "hours": "8:00 AM – 10:00 PM (By Booking)",
+      "phone": "+60 3-9285 6002",
+      "image": "",
+      "description": "Dewan Bunga Raya (West Hall)",
+      "mapShape": {
+        "type": "rect",
+        "x": 272,
+        "y": 82,
+        "width": 150,
+        "height": 243
+      },
+      "labelPos": {
+        "x": 347.0,
+        "y": 203.5
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            254,
+            336
+          ],
+          [
+            347,
+            336
+          ],
+          [
+            347,
+            325
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 347,
+          "y": 325,
+          "width": 24
+        },
+        {
+          "x": 272,
+          "y": 160,
+          "width": 18
+        }
+      ]
+    },
+    {
+      "id": "l4-11",
+      "lotNumber": "L4-11",
+      "name": "STAFF LOUNGE",
+      "category": "Kemudahan (Level 4)",
+      "floor": 4,
+      "hours": "7:30 AM – 8:00 PM",
+      "phone": "",
+      "image": "",
+      "description": "Staff Lounge near North Exit A1",
+      "mapShape": {
+        "type": "rect",
+        "x": 422,
+        "y": 82,
+        "width": 60,
+        "height": 194
+      },
+      "labelPos": {
+        "x": 452.0,
+        "y": 179.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            254,
+            336
+          ],
+          [
+            452,
+            336
+          ],
+          [
+            452,
+            276
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 452,
+          "y": 276,
+          "width": 22
+        }
+      ]
+    },
+    {
+      "id": "l4-12",
+      "lotNumber": "L4-12",
+      "name": "DEWAN MAWAR",
+      "category": "Dewan (Level 4)",
+      "floor": 4,
+      "hours": "8:00 AM – 10:00 PM (By Booking)",
+      "phone": "+60 3-9285 6004",
+      "image": "",
+      "description": "Dewan Mawar (East Hall)",
+      "mapShape": {
+        "type": "rect",
+        "x": 482,
+        "y": 82,
+        "width": 156,
+        "height": 243
+      },
+      "labelPos": {
+        "x": 560.0,
+        "y": 203.5
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            254,
+            336
+          ],
+          [
+            560,
+            336
+          ],
+          [
+            560,
+            325
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 560,
+          "y": 325,
+          "width": 24
+        }
+      ]
+    },
+    {
+      "id": "l4-13",
+      "lotNumber": "L4-13",
+      "name": "PEMANDU",
+      "category": "Operasi (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Pemandu",
+      "mapShape": {
+        "type": "rect",
+        "x": 668,
+        "y": 94,
+        "width": 50,
+        "height": 54
+      },
+      "labelPos": {
+        "x": 693.0,
+        "y": 121.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            254,
+            336
+          ],
+          [
+            653,
+            336
+          ],
+          [
+            653,
+            132
+          ],
+          [
+            668,
+            132
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 668,
+          "y": 132,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l4-14",
+      "lotNumber": "L4-14",
+      "name": "STOR",
+      "category": "Stor (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Stor (North-East 1)",
+      "mapShape": {
+        "type": "rect",
+        "x": 668,
+        "y": 148,
+        "width": 50,
+        "height": 30
+      },
+      "labelPos": {
+        "x": 693.0,
+        "y": 163.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            254,
+            336
+          ],
+          [
+            653,
+            336
+          ],
+          [
+            653,
+            163
+          ],
+          [
+            668,
+            163
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 668,
+          "y": 163,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-15",
+      "lotNumber": "L4-15",
+      "name": "STOR",
+      "category": "Stor (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Stor (North-East 2)",
+      "mapShape": {
+        "type": "rect",
+        "x": 668,
+        "y": 178,
+        "width": 50,
+        "height": 30
+      },
+      "labelPos": {
+        "x": 693.0,
+        "y": 193.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            254,
+            336
+          ],
+          [
+            653,
+            336
+          ],
+          [
+            653,
+            193
+          ],
+          [
+            668,
+            193
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 668,
+          "y": 193,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-16",
+      "lotNumber": "L4-16",
+      "name": "STOR",
+      "category": "Stor (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Stor (North-East 3)",
+      "mapShape": {
+        "type": "rect",
+        "x": 668,
+        "y": 208,
+        "width": 50,
+        "height": 30
+      },
+      "labelPos": {
+        "x": 693.0,
+        "y": 223.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            254,
+            336
+          ],
+          [
+            653,
+            336
+          ],
+          [
+            653,
+            223
+          ],
+          [
+            668,
+            223
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 668,
+          "y": 223,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-17",
+      "lotNumber": "L4-17",
+      "name": "STOR",
+      "category": "Stor (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Stor (North-East 4)",
+      "mapShape": {
+        "type": "rect",
+        "x": 668,
+        "y": 238,
+        "width": 50,
+        "height": 30
+      },
+      "labelPos": {
+        "x": 693.0,
+        "y": 253.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            254,
+            336
+          ],
+          [
+            653,
+            336
+          ],
+          [
+            653,
+            253
+          ],
+          [
+            668,
+            253
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 668,
+          "y": 253,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-18",
+      "lotNumber": "L4-18",
+      "name": "STOR",
+      "category": "Stor (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Stor (North-East 5)",
+      "mapShape": {
+        "type": "rect",
+        "x": 668,
+        "y": 268,
+        "width": 50,
+        "height": 57
+      },
+      "labelPos": {
+        "x": 693.0,
+        "y": 296.5
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            254,
+            336
+          ],
+          [
+            653,
+            336
+          ],
+          [
+            653,
+            286
+          ],
+          [
+            668,
+            286
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 668,
+          "y": 286,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l4-19",
+      "lotNumber": "L4-19",
+      "name": "SURAU (F)",
+      "category": "Surau (Level 4)",
+      "floor": 4,
+      "hours": "Open 24 Hours",
+      "phone": "",
+      "image": "",
+      "description": "Surau Perempuan (Female Prayer Room)",
+      "mapShape": {
+        "type": "polygon",
+        "points": [
+          [
+            718,
+            94
+          ],
+          [
+            818,
+            94
+          ],
+          [
+            818,
+            200
+          ],
+          [
+            786,
+            200
+          ],
+          [
+            786,
+            252
+          ],
+          [
+            718,
+            252
+          ]
+        ]
+      },
+      "labelPos": {
+        "x": 766,
+        "y": 156
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            254,
+            336
+          ],
+          [
+            733,
+            336
+          ],
+          [
+            733,
+            260
+          ],
+          [
+            752,
+            260
+          ],
+          [
+            752,
+            252
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 752,
+          "y": 252,
+          "width": 18
+        }
+      ]
+    },
+    {
+      "id": "l4-20",
+      "lotNumber": "L4-20",
+      "name": "SURAU (M)",
+      "category": "Surau (Level 4)",
+      "floor": 4,
+      "hours": "Open 24 Hours",
+      "phone": "",
+      "image": "",
+      "description": "Surau Lelaki (Male Prayer Room)",
+      "mapShape": {
+        "type": "rect",
+        "x": 818,
+        "y": 94,
+        "width": 128,
+        "height": 106
+      },
+      "labelPos": {
+        "x": 882.0,
+        "y": 148.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            254,
+            336
+          ],
+          [
+            733,
+            336
+          ],
+          [
+            733,
+            260
+          ],
+          [
+            838,
+            260
+          ],
+          [
+            838,
+            200
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 838,
+          "y": 200,
+          "width": 18
+        }
+      ]
+    },
+    {
+      "id": "l4-21",
+      "lotNumber": "L4-21",
+      "name": "KPP",
+      "category": "IT / JTM (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik KPP (IT 3 West)",
+      "mapShape": {
+        "type": "rect",
+        "x": 262,
+        "y": 348,
+        "width": 40,
+        "height": 44
+      },
+      "labelPos": {
+        "x": 282.0,
+        "y": 370.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            294,
+            449
+          ],
+          [
+            294,
+            412
+          ],
+          [
+            286,
+            412
+          ],
+          [
+            286,
+            392
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 286,
+          "y": 392,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-22",
+      "lotNumber": "L4-22",
+      "name": "KPP",
+      "category": "IT / JTM (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik KPP (IT 3 East)",
+      "mapShape": {
+        "type": "rect",
+        "x": 302,
+        "y": 348,
+        "width": 40,
+        "height": 44
+      },
+      "labelPos": {
+        "x": 322.0,
+        "y": 370.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            294,
+            449
+          ],
+          [
+            294,
+            412
+          ],
+          [
+            318,
+            412
+          ],
+          [
+            318,
+            392
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 318,
+          "y": 392,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-23",
+      "lotNumber": "L4-23",
+      "name": "IT 3",
+      "category": "IT / Makmal (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik IT 3",
+      "mapShape": {
+        "type": "rect",
+        "x": 262,
+        "y": 392,
+        "width": 80,
+        "height": 46
+      },
+      "labelPos": {
+        "x": 302.0,
+        "y": 415.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            294,
+            449
+          ],
+          [
+            294,
+            438
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 294,
+          "y": 438,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l4-24",
+      "lotNumber": "L4-24",
+      "name": "JTM SENGGARAAN",
+      "category": "JTM (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "JTM Senggaraan",
+      "mapShape": {
+        "type": "rect",
+        "x": 342,
+        "y": 348,
+        "width": 74,
+        "height": 90
+      },
+      "labelPos": {
+        "x": 379.0,
+        "y": 393.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            362,
+            449
+          ],
+          [
+            362,
+            438
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 362,
+          "y": 438,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l4-25",
+      "lotNumber": "L4-25",
+      "name": "KPP",
+      "category": "IGU (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik KPP (IGU)",
+      "mapShape": {
+        "type": "rect",
+        "x": 416,
+        "y": 348,
+        "width": 52,
+        "height": 42
+      },
+      "labelPos": {
+        "x": 442.0,
+        "y": 369.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            442,
+            449
+          ],
+          [
+            442,
+            410
+          ],
+          [
+            432,
+            410
+          ],
+          [
+            432,
+            390
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 432,
+          "y": 390,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-26",
+      "lotNumber": "L4-26",
+      "name": "IGU",
+      "category": "IGU (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Pejabat IGU",
+      "mapShape": {
+        "type": "polygon",
+        "points": [
+          [
+            468,
+            348
+          ],
+          [
+            484,
+            348
+          ],
+          [
+            484,
+            438
+          ],
+          [
+            416,
+            438
+          ],
+          [
+            416,
+            390
+          ],
+          [
+            468,
+            390
+          ]
+        ]
+      },
+      "labelPos": {
+        "x": 448.0,
+        "y": 414.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            442,
+            449
+          ],
+          [
+            442,
+            438
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 442,
+          "y": 438,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l4-27",
+      "lotNumber": "L4-27",
+      "name": "BANQUET",
+      "category": "Dewan / Mesyuarat (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Banquet (Level 4)",
+      "mapShape": {
+        "type": "rect",
+        "x": 484,
+        "y": 348,
+        "width": 74,
+        "height": 90
+      },
+      "labelPos": {
+        "x": 521.0,
+        "y": 393.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            521,
+            449
+          ],
+          [
+            521,
+            438
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 521,
+          "y": 438,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l4-28",
+      "lotNumber": "L4-28",
+      "name": "MELATI 2",
+      "category": "Bilik Mesyuarat (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Mesyuarat Melati 2",
+      "mapShape": {
+        "type": "rect",
+        "x": 558,
+        "y": 348,
+        "width": 78,
+        "height": 90
+      },
+      "labelPos": {
+        "x": 597.0,
+        "y": 393.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            597,
+            449
+          ],
+          [
+            597,
+            438
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 597,
+          "y": 438,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l4-29",
+      "lotNumber": "L4-29",
+      "name": "MELATI 1",
+      "category": "Bilik Mesyuarat (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Mesyuarat Melati 1",
+      "mapShape": {
+        "type": "rect",
+        "x": 636,
+        "y": 348,
+        "width": 79,
+        "height": 90
+      },
+      "labelPos": {
+        "x": 675.5,
+        "y": 393.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            675,
+            449
+          ],
+          [
+            675,
+            438
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 675,
+          "y": 438,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l4-30",
+      "lotNumber": "L4-30",
+      "name": "B. BINCANG",
+      "category": "JPPA (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Bincang (East Wing)",
+      "mapShape": {
+        "type": "rect",
+        "x": 736,
+        "y": 394,
+        "width": 42,
+        "height": 34
+      },
+      "labelPos": {
+        "x": 757.0,
+        "y": 411.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            726,
+            336
+          ],
+          [
+            726,
+            444
+          ],
+          [
+            764,
+            444
+          ],
+          [
+            764,
+            428
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 764,
+          "y": 428,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-31",
+      "lotNumber": "L4-31",
+      "name": "B. MESYUARAT",
+      "category": "JPPA (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Mesyuarat (East Wing)",
+      "mapShape": {
+        "type": "rect",
+        "x": 778,
+        "y": 394,
+        "width": 78,
+        "height": 50
+      },
+      "labelPos": {
+        "x": 817.0,
+        "y": 419.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            726,
+            336
+          ],
+          [
+            726,
+            383
+          ],
+          [
+            812,
+            383
+          ],
+          [
+            812,
+            394
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 812,
+          "y": 394,
+          "width": 16
+        }
+      ]
+    },
+    {
+      "id": "l4-32",
+      "lotNumber": "L4-32",
+      "name": "KAUNTER",
+      "category": "JPPA (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Kaunter JPPA",
+      "mapShape": {
+        "type": "rect",
+        "x": 736,
+        "y": 428,
+        "width": 42,
+        "height": 32
+      },
+      "labelPos": {
+        "x": 757.0,
+        "y": 444.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            726,
+            336
+          ],
+          [
+            726,
+            444
+          ],
+          [
+            736,
+            444
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 736,
+          "y": 444,
+          "width": 16
+        }
+      ]
+    },
+    {
+      "id": "l4-33",
+      "lotNumber": "L4-33",
+      "name": "TIMB. PENGARAH",
+      "category": "JTM (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Pejabat Timbalan Pengarah (JTM)",
+      "mapShape": {
+        "type": "rect",
+        "x": 28,
+        "y": 460,
+        "width": 68,
+        "height": 42
+      },
+      "labelPos": {
+        "x": 62.0,
+        "y": 481.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            118,
+            449
+          ],
+          [
+            118,
+            488
+          ],
+          [
+            96,
+            488
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 96,
+          "y": 488,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-34",
+      "lotNumber": "L4-34",
+      "name": "PENGARAH",
+      "category": "JTM (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Pejabat Pengarah (JTM)",
+      "mapShape": {
+        "type": "rect",
+        "x": 28,
+        "y": 502,
+        "width": 50,
+        "height": 74
+      },
+      "labelPos": {
+        "x": 53.0,
+        "y": 539.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            118,
+            449
+          ],
+          [
+            118,
+            518
+          ],
+          [
+            78,
+            518
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 78,
+          "y": 518,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-35",
+      "lotNumber": "L4-35",
+      "name": "JTM MAIN OFFICE",
+      "category": "JTM (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "+60 3-9285 6020",
+      "image": "",
+      "description": "JTM Main Office",
+      "mapShape": {
+        "type": "polygon",
+        "points": [
+          [
+            96,
+            460
+          ],
+          [
+            184,
+            460
+          ],
+          [
+            184,
+            576
+          ],
+          [
+            78,
+            576
+          ],
+          [
+            78,
+            502
+          ],
+          [
+            96,
+            502
+          ]
+        ]
+      },
+      "labelPos": {
+        "x": 136,
+        "y": 518
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            118,
+            449
+          ],
+          [
+            118,
+            460
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 118,
+          "y": 460,
+          "width": 18
+        }
+      ]
+    },
+    {
+      "id": "l4-36",
+      "lotNumber": "L4-36",
+      "name": "JTM SECOND OFFICE",
+      "category": "JTM (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "JTM Second Office",
+      "mapShape": {
+        "type": "rect",
+        "x": 184,
+        "y": 460,
+        "width": 72,
+        "height": 116
+      },
+      "labelPos": {
+        "x": 220.0,
+        "y": 519.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            224,
+            449
+          ],
+          [
+            224,
+            460
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 224,
+          "y": 460,
+          "width": 18
+        }
+      ]
+    },
+    {
+      "id": "l4-37",
+      "lotNumber": "L4-37",
+      "name": "BILIK BINCANG",
+      "category": "Audit Dalam (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Bincang (Audit Dalam)",
+      "mapShape": {
+        "type": "rect",
+        "x": 256,
+        "y": 508,
+        "width": 52,
+        "height": 36
+      },
+      "labelPos": {
+        "x": 282.0,
+        "y": 526.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            282,
+            449
+          ],
+          [
+            282,
+            486
+          ],
+          [
+            336,
+            486
+          ],
+          [
+            336,
+            526
+          ],
+          [
+            308,
+            526
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 308,
+          "y": 526,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-38",
+      "lotNumber": "L4-38",
+      "name": "T. PENGARAH",
+      "category": "Audit Dalam (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Pejabat T. Pengarah (Audit Dalam)",
+      "mapShape": {
+        "type": "rect",
+        "x": 256,
+        "y": 544,
+        "width": 70,
+        "height": 40
+      },
+      "labelPos": {
+        "x": 291.0,
+        "y": 563.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            282,
+            449
+          ],
+          [
+            282,
+            486
+          ],
+          [
+            344,
+            486
+          ],
+          [
+            344,
+            562
+          ],
+          [
+            326,
+            562
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 326,
+          "y": 562,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-39",
+      "lotNumber": "L4-39",
+      "name": "AUDIT DALAM",
+      "category": "Audit Dalam (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "+60 3-9285 6025",
+      "image": "",
+      "description": "Unit Audit Dalam",
+      "mapShape": {
+        "type": "polygon",
+        "points": [
+          [
+            256,
+            460
+          ],
+          [
+            386,
+            460
+          ],
+          [
+            386,
+            584
+          ],
+          [
+            326,
+            584
+          ],
+          [
+            326,
+            544
+          ],
+          [
+            308,
+            544
+          ],
+          [
+            308,
+            508
+          ],
+          [
+            256,
+            508
+          ]
+        ]
+      },
+      "labelPos": {
+        "x": 344,
+        "y": 494
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            282,
+            449
+          ],
+          [
+            282,
+            460
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 282,
+          "y": 460,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l4-40",
+      "lotNumber": "L4-40",
+      "name": "STOR",
+      "category": "Audit Dalam (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Stor (Audit Dalam)",
+      "mapShape": {
+        "type": "rect",
+        "x": 386,
+        "y": 460,
+        "width": 26,
+        "height": 64
+      },
+      "labelPos": {
+        "x": 399.0,
+        "y": 492.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            282,
+            449
+          ],
+          [
+            282,
+            486
+          ],
+          [
+            360,
+            486
+          ],
+          [
+            360,
+            536
+          ],
+          [
+            399,
+            536
+          ],
+          [
+            399,
+            524
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 399,
+          "y": 524,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-41",
+      "lotNumber": "L4-41",
+      "name": "STOR PERABOT CAWANGAN",
+      "category": "Stor (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Stor Perabot Cawangan",
+      "mapShape": {
+        "type": "rect",
+        "x": 412,
+        "y": 460,
+        "width": 62,
+        "height": 124
+      },
+      "labelPos": {
+        "x": 443.0,
+        "y": 521.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            456,
+            449
+          ],
+          [
+            456,
+            460
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 456,
+          "y": 460,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l4-42",
+      "lotNumber": "L4-42",
+      "name": "STOR PUSAT",
+      "category": "Stor (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Stor Pusat",
+      "mapShape": {
+        "type": "rect",
+        "x": 474,
+        "y": 460,
+        "width": 64,
+        "height": 124
+      },
+      "labelPos": {
+        "x": 506.0,
+        "y": 521.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            506,
+            449
+          ],
+          [
+            506,
+            460
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 506,
+          "y": 460,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l4-43",
+      "lotNumber": "L4-43",
+      "name": "GYM",
+      "category": "Kemudahan (Level 4)",
+      "floor": 4,
+      "hours": "7:00 AM – 9:00 PM (Daily)",
+      "phone": "",
+      "image": "",
+      "description": "Gymnasium",
+      "mapShape": {
+        "type": "rect",
+        "x": 556,
+        "y": 460,
+        "width": 68,
+        "height": 124
+      },
+      "labelPos": {
+        "x": 590.0,
+        "y": 521.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            576,
+            449
+          ],
+          [
+            576,
+            460
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 576,
+          "y": 460,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l4-44",
+      "lotNumber": "L4-44",
+      "name": "JPPA",
+      "category": "JPPA (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "+60 3-9285 6030",
+      "image": "",
+      "description": "Jabatan Pembangunan & Pengurusan Aset (JPPA)",
+      "mapShape": {
+        "type": "polygon",
+        "points": [
+          [
+            624,
+            460
+          ],
+          [
+            946,
+            460
+          ],
+          [
+            946,
+            496
+          ],
+          [
+            896,
+            496
+          ],
+          [
+            896,
+            532
+          ],
+          [
+            894,
+            532
+          ],
+          [
+            894,
+            584
+          ],
+          [
+            858,
+            584
+          ],
+          [
+            858,
+            532
+          ],
+          [
+            726,
+            532
+          ],
+          [
+            726,
+            540
+          ],
+          [
+            624,
+            540
+          ]
+        ]
+      },
+      "labelPos": {
+        "x": 776,
+        "y": 496
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            748,
+            449
+          ],
+          [
+            748,
+            460
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 748,
+          "y": 460,
+          "width": 22
+        }
+      ]
+    },
+    {
+      "id": "l4-45",
+      "lotNumber": "L4-45",
+      "name": "B. MESYUARAT/TENDER",
+      "category": "JPPA (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Mesyuarat / Tender (JPPA)",
+      "mapShape": {
+        "type": "rect",
+        "x": 624,
+        "y": 540,
+        "width": 102,
+        "height": 44
+      },
+      "labelPos": {
+        "x": 675.0,
+        "y": 562.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            748,
+            449
+          ],
+          [
+            748,
+            504
+          ],
+          [
+            644,
+            504
+          ],
+          [
+            644,
+            540
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 644,
+          "y": 540,
+          "width": 16
+        }
+      ]
+    },
+    {
+      "id": "l4-46",
+      "lotNumber": "L4-46",
+      "name": "BILIK FAIL",
+      "category": "JPPA (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Fail (JPPA)",
+      "mapShape": {
+        "type": "rect",
+        "x": 726,
+        "y": 532,
+        "width": 60,
+        "height": 52
+      },
+      "labelPos": {
+        "x": 756.0,
+        "y": 558.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            748,
+            449
+          ],
+          [
+            748,
+            504
+          ],
+          [
+            770,
+            504
+          ],
+          [
+            770,
+            532
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 770,
+          "y": 532,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l4-47",
+      "lotNumber": "L4-47",
+      "name": "KPP",
+      "category": "JPPA (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik KPP (JPPA - West)",
+      "mapShape": {
+        "type": "rect",
+        "x": 786,
+        "y": 532,
+        "width": 36,
+        "height": 52
+      },
+      "labelPos": {
+        "x": 804.0,
+        "y": 558.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            748,
+            449
+          ],
+          [
+            748,
+            504
+          ],
+          [
+            798,
+            504
+          ],
+          [
+            798,
+            532
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 798,
+          "y": 532,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-48",
+      "lotNumber": "L4-48",
+      "name": "KPP",
+      "category": "JPPA (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik KPP (JPPA - East)",
+      "mapShape": {
+        "type": "rect",
+        "x": 822,
+        "y": 532,
+        "width": 36,
+        "height": 52
+      },
+      "labelPos": {
+        "x": 840.0,
+        "y": 558.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            748,
+            449
+          ],
+          [
+            748,
+            504
+          ],
+          [
+            834,
+            504
+          ],
+          [
+            834,
+            532
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 834,
+          "y": 532,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-49",
+      "lotNumber": "L4-49",
+      "name": "SU",
+      "category": "JPPA (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik SU (JPPA)",
+      "mapShape": {
+        "type": "rect",
+        "x": 896,
+        "y": 496,
+        "width": 50,
+        "height": 36
+      },
+      "labelPos": {
+        "x": 921.0,
+        "y": 514.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            748,
+            449
+          ],
+          [
+            748,
+            514
+          ],
+          [
+            896,
+            514
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 896,
+          "y": 514,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l4-50",
+      "lotNumber": "L4-50",
+      "name": "PENGARAH KANAN",
+      "category": "JPPA (Level 4)",
+      "floor": 4,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Pejabat Pengarah Kanan (JPPA)",
+      "mapShape": {
+        "type": "rect",
+        "x": 894,
+        "y": 532,
+        "width": 52,
+        "height": 52
+      },
+      "labelPos": {
+        "x": 920.0,
+        "y": 558.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            252,
+            336
+          ],
+          [
+            252,
+            449
+          ],
+          [
+            748,
+            449
+          ],
+          [
+            748,
+            514
+          ],
+          [
+            912,
+            514
+          ],
+          [
+            912,
+            532
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 912,
+          "y": 532,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-01",
+      "lotNumber": "L5-01",
+      "name": "PENGERUSI",
+      "category": "Eksekutif (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "+60 3-9285 6101",
+      "image": "",
+      "description": "Pejabat Pengerusi",
+      "mapShape": {
+        "type": "polygon",
+        "points": [
+          [
+            72,
+            92
+          ],
+          [
+            204,
+            92
+          ],
+          [
+            204,
+            132
+          ],
+          [
+            162,
+            132
+          ],
+          [
+            162,
+            152
+          ],
+          [
+            72,
+            152
+          ]
+        ]
+      },
+      "labelPos": {
+        "x": 124,
+        "y": 122
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            188,
+            216
+          ],
+          [
+            188,
+            155
+          ],
+          [
+            176,
+            155
+          ],
+          [
+            176,
+            132
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 176,
+          "y": 132,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-02",
+      "lotNumber": "L5-02",
+      "name": "SU(1)",
+      "category": "Eksekutif (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "SU(1) Pengerusi",
+      "mapShape": {
+        "type": "rect",
+        "x": 162,
+        "y": 132,
+        "width": 42,
+        "height": 46
+      },
+      "labelPos": {
+        "x": 183.0,
+        "y": 155.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            188,
+            216
+          ],
+          [
+            188,
+            178
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 188,
+          "y": 178,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-03",
+      "lotNumber": "L5-03",
+      "name": "PANTRI",
+      "category": "Eksekutif (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Pantri Eksekutif",
+      "mapShape": {
+        "type": "rect",
+        "x": 124,
+        "y": 178,
+        "width": 56,
+        "height": 26
+      },
+      "labelPos": {
+        "x": 152.0,
+        "y": 191.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            188,
+            216
+          ],
+          [
+            188,
+            191
+          ],
+          [
+            180,
+            191
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 180,
+          "y": 191,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-04",
+      "lotNumber": "L5-04",
+      "name": "CHIEF EXEC. OFFICER",
+      "category": "Eksekutif (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "+60 3-9285 6102",
+      "image": "",
+      "description": "Pejabat Chief Executive Officer (CEO)",
+      "mapShape": {
+        "type": "rect",
+        "x": 68,
+        "y": 204,
+        "width": 94,
+        "height": 76
+      },
+      "labelPos": {
+        "x": 115.0,
+        "y": 242.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            196,
+            216
+          ],
+          [
+            196,
+            224
+          ],
+          [
+            162,
+            224
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 162,
+          "y": 224,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-05",
+      "lotNumber": "L5-05",
+      "name": "SU(1)",
+      "category": "Eksekutif (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "SU(1) Chief Executive Officer",
+      "mapShape": {
+        "type": "rect",
+        "x": 162,
+        "y": 204,
+        "width": 34,
+        "height": 58
+      },
+      "labelPos": {
+        "x": 179.0,
+        "y": 233.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            202,
+            216
+          ],
+          [
+            202,
+            224
+          ],
+          [
+            196,
+            224
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 196,
+          "y": 224,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-06",
+      "lotNumber": "L5-06",
+      "name": "LOUNGE",
+      "category": "Eksekutif (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Executive Lounge",
+      "mapShape": {
+        "type": "rect",
+        "x": 200,
+        "y": 222,
+        "width": 62,
+        "height": 42
+      },
+      "labelPos": {
+        "x": 231.0,
+        "y": 243.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            243
+          ],
+          [
+            262,
+            243
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 262,
+          "y": 243,
+          "width": 18
+        }
+      ]
+    },
+    {
+      "id": "l5-07",
+      "lotNumber": "L5-07",
+      "name": "BILIK MESYUARAT ORKID",
+      "category": "Bilik Mesyuarat (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Mesyuarat Orkid",
+      "mapShape": {
+        "type": "rect",
+        "x": 208,
+        "y": 82,
+        "width": 90,
+        "height": 122
+      },
+      "labelPos": {
+        "x": 253.0,
+        "y": 143.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            253,
+            216
+          ],
+          [
+            253,
+            204
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 253,
+          "y": 204,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l5-08",
+      "lotNumber": "L5-08",
+      "name": "BANQUET",
+      "category": "Dewan / Mesyuarat (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Banquet (Level 5)",
+      "mapShape": {
+        "type": "rect",
+        "x": 298,
+        "y": 82,
+        "width": 64,
+        "height": 122
+      },
+      "labelPos": {
+        "x": 330.0,
+        "y": 143.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            330,
+            216
+          ],
+          [
+            330,
+            204
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 330,
+          "y": 204,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l5-09",
+      "lotNumber": "L5-09",
+      "name": "Bilik Cetak",
+      "category": "Operasi (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Cetak",
+      "mapShape": {
+        "type": "rect",
+        "x": 362,
+        "y": 82,
+        "width": 42,
+        "height": 66
+      },
+      "labelPos": {
+        "x": 383.0,
+        "y": 115.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            383,
+            216
+          ],
+          [
+            383,
+            148
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 383,
+          "y": 148,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-10",
+      "lotNumber": "L5-10",
+      "name": "Bilik Pegawai Khas",
+      "category": "Eksekutif (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Pegawai Khas",
+      "mapShape": {
+        "type": "rect",
+        "x": 362,
+        "y": 148,
+        "width": 42,
+        "height": 56
+      },
+      "labelPos": {
+        "x": 383.0,
+        "y": 176.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            383,
+            216
+          ],
+          [
+            383,
+            204
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 383,
+          "y": 204,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-11",
+      "lotNumber": "L5-11",
+      "name": "UTILITI",
+      "category": "Utiliti (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Utiliti (North-Center West)",
+      "mapShape": {
+        "type": "rect",
+        "x": 452,
+        "y": 30,
+        "width": 50,
+        "height": 52
+      },
+      "labelPos": {
+        "x": 477.0,
+        "y": 56.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            412,
+            216
+          ],
+          [
+            412,
+            88
+          ],
+          [
+            466,
+            88
+          ],
+          [
+            466,
+            82
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 466,
+          "y": 82,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-12",
+      "lotNumber": "L5-12",
+      "name": "UTILITI",
+      "category": "Utiliti (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Utiliti (North-Center East)",
+      "mapShape": {
+        "type": "rect",
+        "x": 502,
+        "y": 30,
+        "width": 54,
+        "height": 52
+      },
+      "labelPos": {
+        "x": 529.0,
+        "y": 56.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            516,
+            216
+          ],
+          [
+            516,
+            100
+          ],
+          [
+            526,
+            100
+          ],
+          [
+            526,
+            82
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 526,
+          "y": 82,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-13",
+      "lotNumber": "L5-13",
+      "name": "STUDIO",
+      "category": "Media / SPP (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Studio",
+      "mapShape": {
+        "type": "rect",
+        "x": 420,
+        "y": 82,
+        "width": 60,
+        "height": 90
+      },
+      "labelPos": {
+        "x": 450.0,
+        "y": 127.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            412,
+            216
+          ],
+          [
+            412,
+            186
+          ],
+          [
+            428,
+            186
+          ],
+          [
+            428,
+            172
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 428,
+          "y": 172,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-14",
+      "lotNumber": "L5-14",
+      "name": "PENGARAH",
+      "category": "SPP (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Pejabat Pengarah (SPP)",
+      "mapShape": {
+        "type": "rect",
+        "x": 438,
+        "y": 172,
+        "width": 62,
+        "height": 34
+      },
+      "labelPos": {
+        "x": 469.0,
+        "y": 189.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            516,
+            216
+          ],
+          [
+            516,
+            189
+          ],
+          [
+            500,
+            189
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 500,
+          "y": 189,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-15",
+      "lotNumber": "L5-15",
+      "name": "SPP RUANG KERJA",
+      "category": "SPP (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "SPP & Ruang Kerja",
+      "mapShape": {
+        "type": "polygon",
+        "points": [
+          [
+            480,
+            82
+          ],
+          [
+            548,
+            82
+          ],
+          [
+            548,
+            206
+          ],
+          [
+            500,
+            206
+          ],
+          [
+            500,
+            172
+          ],
+          [
+            480,
+            172
+          ]
+        ]
+      },
+      "labelPos": {
+        "x": 520,
+        "y": 144
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            516,
+            216
+          ],
+          [
+            516,
+            206
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 516,
+          "y": 206,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l5-16",
+      "lotNumber": "L5-16",
+      "name": "PENGARAH",
+      "category": "Bahagian Utara-Timur (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Pejabat Pengarah (North-East 1)",
+      "mapShape": {
+        "type": "rect",
+        "x": 576,
+        "y": 92,
+        "width": 76,
+        "height": 48
+      },
+      "labelPos": {
+        "x": 614.0,
+        "y": 116.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            734,
+            216
+          ],
+          [
+            734,
+            154
+          ],
+          [
+            640,
+            154
+          ],
+          [
+            640,
+            140
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 640,
+          "y": 140,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-17",
+      "lotNumber": "L5-17",
+      "name": "PENGARAH",
+      "category": "Bahagian Utara-Timur (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Pejabat Pengarah (North-East 2)",
+      "mapShape": {
+        "type": "rect",
+        "x": 652,
+        "y": 92,
+        "width": 70,
+        "height": 48
+      },
+      "labelPos": {
+        "x": 687.0,
+        "y": 116.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            734,
+            216
+          ],
+          [
+            734,
+            154
+          ],
+          [
+            668,
+            154
+          ],
+          [
+            668,
+            140
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 668,
+          "y": 140,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-18",
+      "lotNumber": "L5-18",
+      "name": "UTILITI",
+      "category": "Utiliti (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Utiliti (North-East 1)",
+      "mapShape": {
+        "type": "rect",
+        "x": 722,
+        "y": 92,
+        "width": 70,
+        "height": 48
+      },
+      "labelPos": {
+        "x": 757.0,
+        "y": 116.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            734,
+            216
+          ],
+          [
+            734,
+            154
+          ],
+          [
+            740,
+            154
+          ],
+          [
+            740,
+            140
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 740,
+          "y": 140,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-19",
+      "lotNumber": "L5-19",
+      "name": "BILIK BINCANG",
+      "category": "Bahagian Utara-Timur (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Bincang (North-East Top)",
+      "mapShape": {
+        "type": "rect",
+        "x": 792,
+        "y": 92,
+        "width": 34,
+        "height": 60
+      },
+      "labelPos": {
+        "x": 809.0,
+        "y": 122.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            806,
+            216
+          ],
+          [
+            806,
+            178
+          ],
+          [
+            809,
+            178
+          ],
+          [
+            809,
+            152
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 809,
+          "y": 152,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-20",
+      "lotNumber": "L5-20",
+      "name": "UTILITI",
+      "category": "Utiliti (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Utiliti (North-East 2)",
+      "mapShape": {
+        "type": "rect",
+        "x": 826,
+        "y": 92,
+        "width": 40,
+        "height": 60
+      },
+      "labelPos": {
+        "x": 846.0,
+        "y": 122.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            806,
+            216
+          ],
+          [
+            806,
+            178
+          ],
+          [
+            846,
+            178
+          ],
+          [
+            846,
+            152
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 846,
+          "y": 152,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-21",
+      "lotNumber": "L5-21",
+      "name": "UTILITI",
+      "category": "Utiliti (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Utiliti (North-East Corner)",
+      "mapShape": {
+        "type": "rect",
+        "x": 898,
+        "y": 100,
+        "width": 48,
+        "height": 58
+      },
+      "labelPos": {
+        "x": 922.0,
+        "y": 129.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            806,
+            216
+          ],
+          [
+            806,
+            178
+          ],
+          [
+            882,
+            178
+          ],
+          [
+            882,
+            130
+          ],
+          [
+            898,
+            130
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 898,
+          "y": 130,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-22",
+      "lotNumber": "L5-22",
+      "name": "BILIK BINCANG",
+      "category": "Bahagian Utara-Timur (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Bincang (North-East Corridor)",
+      "mapShape": {
+        "type": "rect",
+        "x": 548,
+        "y": 156,
+        "width": 50,
+        "height": 50
+      },
+      "labelPos": {
+        "x": 573.0,
+        "y": 181.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            582,
+            216
+          ],
+          [
+            582,
+            206
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 582,
+          "y": 206,
+          "width": 18
+        }
+      ]
+    },
+    {
+      "id": "l5-23",
+      "lotNumber": "L5-23",
+      "name": "RUANG BINCANG",
+      "category": "Bahagian Utara-Timur (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Ruang Bincang (West)",
+      "mapShape": {
+        "type": "rect",
+        "x": 626,
+        "y": 168,
+        "width": 48,
+        "height": 38
+      },
+      "labelPos": {
+        "x": 650.0,
+        "y": 187.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            734,
+            216
+          ],
+          [
+            734,
+            154
+          ],
+          [
+            650,
+            154
+          ],
+          [
+            650,
+            168
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 650,
+          "y": 168,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-24",
+      "lotNumber": "L5-24",
+      "name": "RUANG BINCANG",
+      "category": "Bahagian Utara-Timur (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Ruang Bincang (East)",
+      "mapShape": {
+        "type": "rect",
+        "x": 674,
+        "y": 168,
+        "width": 50,
+        "height": 38
+      },
+      "labelPos": {
+        "x": 699.0,
+        "y": 187.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            734,
+            216
+          ],
+          [
+            734,
+            154
+          ],
+          [
+            699,
+            154
+          ],
+          [
+            699,
+            168
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 699,
+          "y": 168,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-25",
+      "lotNumber": "L5-25",
+      "name": "RUANG KERJA",
+      "category": "Bahagian Utara-Timur (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Ruang Kerja (North-East Mid)",
+      "mapShape": {
+        "type": "polygon",
+        "points": [
+          [
+            598,
+            140
+          ],
+          [
+            792,
+            140
+          ],
+          [
+            792,
+            206
+          ],
+          [
+            724,
+            206
+          ],
+          [
+            724,
+            168
+          ],
+          [
+            626,
+            168
+          ],
+          [
+            626,
+            206
+          ],
+          [
+            598,
+            206
+          ]
+        ]
+      },
+      "labelPos": {
+        "x": 756,
+        "y": 172
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            734,
+            216
+          ],
+          [
+            734,
+            206
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 734,
+          "y": 206,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l5-26",
+      "lotNumber": "L5-26",
+      "name": "RUANG KERJA",
+      "category": "Bahagian Utara-Timur (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Ruang Kerja (North-East Far)",
+      "mapShape": {
+        "type": "polygon",
+        "points": [
+          [
+            866,
+            100
+          ],
+          [
+            898,
+            100
+          ],
+          [
+            898,
+            206
+          ],
+          [
+            792,
+            206
+          ],
+          [
+            792,
+            152
+          ],
+          [
+            866,
+            152
+          ]
+        ]
+      },
+      "labelPos": {
+        "x": 850.0,
+        "y": 178.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            806,
+            216
+          ],
+          [
+            806,
+            206
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 806,
+          "y": 206,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l5-27",
+      "lotNumber": "L5-27",
+      "name": "PENGARAH",
+      "category": "Bahagian Utara-Timur (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Pejabat Pengarah (North-East Far)",
+      "mapShape": {
+        "type": "rect",
+        "x": 898,
+        "y": 158,
+        "width": 48,
+        "height": 48
+      },
+      "labelPos": {
+        "x": 922.0,
+        "y": 182.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            806,
+            216
+          ],
+          [
+            806,
+            182
+          ],
+          [
+            898,
+            182
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 898,
+          "y": 182,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-28",
+      "lotNumber": "L5-28",
+      "name": "RUANG MENUNGGU",
+      "category": "Kaunter Utama (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Ruang Menunggu Utama",
+      "mapShape": {
+        "type": "rect",
+        "x": 278,
+        "y": 266,
+        "width": 54,
+        "height": 54
+      },
+      "labelPos": {
+        "x": 305.0,
+        "y": 293.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            293
+          ],
+          [
+            278,
+            293
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 278,
+          "y": 293,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l5-29",
+      "lotNumber": "L5-29",
+      "name": "KAUNTER UTAMA",
+      "category": "Kaunter Utama (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "+60 3-9285 6110",
+      "image": "",
+      "description": "Kaunter Utama (Main Reception)",
+      "mapShape": {
+        "type": "rect",
+        "x": 278,
+        "y": 320,
+        "width": 54,
+        "height": 58
+      },
+      "labelPos": {
+        "x": 305.0,
+        "y": 349.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            345
+          ],
+          [
+            278,
+            345
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 278,
+          "y": 345,
+          "width": 22
+        }
+      ]
+    },
+    {
+      "id": "l5-30",
+      "lotNumber": "L5-30",
+      "name": "PANTRI",
+      "category": "Rafflesia (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Pantri Bilik Mesyuarat Rafflesia",
+      "mapShape": {
+        "type": "rect",
+        "x": 332,
+        "y": 236,
+        "width": 30,
+        "height": 52
+      },
+      "labelPos": {
+        "x": 347.0,
+        "y": 262.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            347,
+            216
+          ],
+          [
+            347,
+            236
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 347,
+          "y": 236,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-31",
+      "lotNumber": "L5-31",
+      "name": "BILIK MESYUARAT RAFFLESIA",
+      "category": "Bilik Mesyuarat (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Mesyuarat Rafflesia",
+      "mapShape": {
+        "type": "polygon",
+        "points": [
+          [
+            362,
+            236
+          ],
+          [
+            482,
+            236
+          ],
+          [
+            482,
+            428
+          ],
+          [
+            360,
+            428
+          ],
+          [
+            360,
+            378
+          ],
+          [
+            332,
+            378
+          ],
+          [
+            332,
+            288
+          ],
+          [
+            362,
+            288
+          ]
+        ]
+      },
+      "labelPos": {
+        "x": 414,
+        "y": 334
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            420,
+            216
+          ],
+          [
+            420,
+            236
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 420,
+          "y": 236,
+          "width": 22
+        },
+        {
+          "x": 420,
+          "y": 428,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l5-32",
+      "lotNumber": "L5-32",
+      "name": "PABX / server",
+      "category": "Operasi / IT (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Server & PABX",
+      "mapShape": {
+        "type": "rect",
+        "x": 282,
+        "y": 378,
+        "width": 50,
+        "height": 32
+      },
+      "labelPos": {
+        "x": 307.0,
+        "y": 394.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            394
+          ],
+          [
+            282,
+            394
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 282,
+          "y": 394,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-33",
+      "lotNumber": "L5-33",
+      "name": "P.A SYSTEM",
+      "category": "Operasi / IT (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik P.A System",
+      "mapShape": {
+        "type": "rect",
+        "x": 332,
+        "y": 378,
+        "width": 28,
+        "height": 48
+      },
+      "labelPos": {
+        "x": 346.0,
+        "y": 402.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            346,
+            453
+          ],
+          [
+            346,
+            426
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 346,
+          "y": 426,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-34",
+      "lotNumber": "L5-34",
+      "name": "S. BOARD",
+      "category": "Operasi / IT (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Switch Board (S. Board)",
+      "mapShape": {
+        "type": "rect",
+        "x": 282,
+        "y": 410,
+        "width": 50,
+        "height": 34
+      },
+      "labelPos": {
+        "x": 307.0,
+        "y": 427.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            307,
+            453
+          ],
+          [
+            307,
+            444
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 307,
+          "y": 444,
+          "width": 16
+        }
+      ]
+    },
+    {
+      "id": "l5-35",
+      "lotNumber": "L5-35",
+      "name": "BILIK BINCANG",
+      "category": "Jab. Kewangan (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Bincang (Jab. Kewangan - North)",
+      "mapShape": {
+        "type": "rect",
+        "x": 502,
+        "y": 226,
+        "width": 34,
+        "height": 58
+      },
+      "labelPos": {
+        "x": 519.0,
+        "y": 255.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            558,
+            216
+          ],
+          [
+            558,
+            256
+          ],
+          [
+            536,
+            256
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 536,
+          "y": 256,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-36",
+      "lotNumber": "L5-36",
+      "name": "SU(1)",
+      "category": "Jab. Kewangan (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "SU(1) Pengarah Kanan Kewangan",
+      "mapShape": {
+        "type": "rect",
+        "x": 502,
+        "y": 284,
+        "width": 46,
+        "height": 34
+      },
+      "labelPos": {
+        "x": 525.0,
+        "y": 301.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            558,
+            216
+          ],
+          [
+            558,
+            301
+          ],
+          [
+            548,
+            301
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 548,
+          "y": 301,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-37",
+      "lotNumber": "L5-37",
+      "name": "PENGARAH KANAN",
+      "category": "Jab. Kewangan (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Pejabat Pengarah Kanan (Jab. Kewangan)",
+      "mapShape": {
+        "type": "rect",
+        "x": 502,
+        "y": 318,
+        "width": 66,
+        "height": 48
+      },
+      "labelPos": {
+        "x": 535.0,
+        "y": 342.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            558,
+            216
+          ],
+          [
+            558,
+            301
+          ],
+          [
+            536,
+            301
+          ],
+          [
+            536,
+            318
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 536,
+          "y": 318,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-38",
+      "lotNumber": "L5-38",
+      "name": "KPP",
+      "category": "Jab. Kewangan (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik KPP (Jab. Kewangan - North 1)",
+      "mapShape": {
+        "type": "rect",
+        "x": 612,
+        "y": 226,
+        "width": 62,
+        "height": 38
+      },
+      "labelPos": {
+        "x": 643.0,
+        "y": 245.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            558,
+            216
+          ],
+          [
+            558,
+            276
+          ],
+          [
+            662,
+            276
+          ],
+          [
+            662,
+            264
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 662,
+          "y": 264,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-39",
+      "lotNumber": "L5-39",
+      "name": "KPP",
+      "category": "Jab. Kewangan (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik KPP (Jab. Kewangan - North 2)",
+      "mapShape": {
+        "type": "rect",
+        "x": 674,
+        "y": 226,
+        "width": 52,
+        "height": 38
+      },
+      "labelPos": {
+        "x": 700.0,
+        "y": 245.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            558,
+            216
+          ],
+          [
+            558,
+            276
+          ],
+          [
+            686,
+            276
+          ],
+          [
+            686,
+            264
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 686,
+          "y": 264,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-40",
+      "lotNumber": "L5-40",
+      "name": "KPP",
+      "category": "Jab. Kewangan (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik KPP (Jab. Kewangan - Center)",
+      "mapShape": {
+        "type": "rect",
+        "x": 568,
+        "y": 288,
+        "width": 40,
+        "height": 48
+      },
+      "labelPos": {
+        "x": 588.0,
+        "y": 312.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            558,
+            216
+          ],
+          [
+            558,
+            276
+          ],
+          [
+            622,
+            276
+          ],
+          [
+            622,
+            322
+          ],
+          [
+            608,
+            322
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 608,
+          "y": 322,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-41",
+      "lotNumber": "L5-41",
+      "name": "Bilik Fail",
+      "category": "Jab. Kewangan (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Fail (Jab. Kewangan)",
+      "mapShape": {
+        "type": "rect",
+        "x": 688,
+        "y": 264,
+        "width": 38,
+        "height": 50
+      },
+      "labelPos": {
+        "x": 707.0,
+        "y": 289.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            558,
+            216
+          ],
+          [
+            558,
+            276
+          ],
+          [
+            660,
+            276
+          ],
+          [
+            660,
+            298
+          ],
+          [
+            688,
+            298
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 688,
+          "y": 298,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-42",
+      "lotNumber": "L5-42",
+      "name": "CFO",
+      "category": "Jab. Kewangan (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "+60 3-9285 6120",
+      "image": "",
+      "description": "Pejabat Chief Financial Officer (CFO)",
+      "mapShape": {
+        "type": "rect",
+        "x": 652,
+        "y": 314,
+        "width": 74,
+        "height": 50
+      },
+      "labelPos": {
+        "x": 689.0,
+        "y": 339.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            548,
+            453
+          ],
+          [
+            548,
+            384
+          ],
+          [
+            674,
+            384
+          ],
+          [
+            674,
+            364
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 674,
+          "y": 364,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-43",
+      "lotNumber": "L5-43",
+      "name": "SU(1)",
+      "category": "Jab. Kewangan (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "SU(1) CFO",
+      "mapShape": {
+        "type": "rect",
+        "x": 668,
+        "y": 364,
+        "width": 58,
+        "height": 30
+      },
+      "labelPos": {
+        "x": 697.0,
+        "y": 379.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            548,
+            453
+          ],
+          [
+            548,
+            379
+          ],
+          [
+            668,
+            379
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 668,
+          "y": 379,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-44",
+      "lotNumber": "L5-44",
+      "name": "UTILITI",
+      "category": "Jab. Kewangan (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Utiliti (Jab. Kewangan)",
+      "mapShape": {
+        "type": "rect",
+        "x": 676,
+        "y": 394,
+        "width": 50,
+        "height": 24
+      },
+      "labelPos": {
+        "x": 701.0,
+        "y": 406.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            548,
+            453
+          ],
+          [
+            548,
+            406
+          ],
+          [
+            676,
+            406
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 676,
+          "y": 406,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-45",
+      "lotNumber": "L5-45",
+      "name": "JAB. KEWANGAN",
+      "category": "Jab. Kewangan (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "+60 3-9285 6121",
+      "image": "",
+      "description": "Jabatan Kewangan",
+      "mapShape": {
+        "type": "polygon",
+        "points": [
+          [
+            536,
+            226
+          ],
+          [
+            612,
+            226
+          ],
+          [
+            612,
+            264
+          ],
+          [
+            688,
+            264
+          ],
+          [
+            688,
+            314
+          ],
+          [
+            652,
+            314
+          ],
+          [
+            652,
+            364
+          ],
+          [
+            668,
+            364
+          ],
+          [
+            668,
+            394
+          ],
+          [
+            676,
+            394
+          ],
+          [
+            676,
+            418
+          ],
+          [
+            502,
+            418
+          ],
+          [
+            502,
+            366
+          ],
+          [
+            568,
+            366
+          ],
+          [
+            568,
+            336
+          ],
+          [
+            608,
+            336
+          ],
+          [
+            608,
+            288
+          ],
+          [
+            548,
+            288
+          ],
+          [
+            548,
+            284
+          ],
+          [
+            536,
+            284
+          ]
+        ]
+      },
+      "labelPos": {
+        "x": 612,
+        "y": 384
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            216
+          ],
+          [
+            558,
+            216
+          ],
+          [
+            558,
+            226
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 558,
+          "y": 226,
+          "width": 20
+        },
+        {
+          "x": 548,
+          "y": 418,
+          "width": 18
+        }
+      ]
+    },
+    {
+      "id": "l5-46",
+      "lotNumber": "L5-46",
+      "name": "BILIK BINCANG",
+      "category": "Jab. Kewangan (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Bincang (Jab. Kewangan - South)",
+      "mapShape": {
+        "type": "rect",
+        "x": 502,
+        "y": 418,
+        "width": 26,
+        "height": 26
+      },
+      "labelPos": {
+        "x": 515.0,
+        "y": 431.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            515,
+            453
+          ],
+          [
+            515,
+            444
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 515,
+          "y": 444,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-47",
+      "lotNumber": "L5-47",
+      "name": "KAUNTER",
+      "category": "Jab. Kewangan (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Kaunter Jabatan Kewangan",
+      "mapShape": {
+        "type": "rect",
+        "x": 528,
+        "y": 418,
+        "width": 40,
+        "height": 26
+      },
+      "labelPos": {
+        "x": 548.0,
+        "y": 431.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            548,
+            453
+          ],
+          [
+            548,
+            444
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 548,
+          "y": 444,
+          "width": 18
+        }
+      ]
+    },
+    {
+      "id": "l5-48",
+      "lotNumber": "L5-48",
+      "name": "AKAUNTAN",
+      "category": "Jab. Kewangan (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Akauntan 1",
+      "mapShape": {
+        "type": "rect",
+        "x": 568,
+        "y": 418,
+        "width": 52,
+        "height": 26
+      },
+      "labelPos": {
+        "x": 594.0,
+        "y": 431.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            548,
+            453
+          ],
+          [
+            548,
+            400
+          ],
+          [
+            582,
+            400
+          ],
+          [
+            582,
+            418
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 582,
+          "y": 418,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-49",
+      "lotNumber": "L5-49",
+      "name": "AKAUNTAN",
+      "category": "Jab. Kewangan (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Akauntan 2",
+      "mapShape": {
+        "type": "rect",
+        "x": 620,
+        "y": 418,
+        "width": 52,
+        "height": 26
+      },
+      "labelPos": {
+        "x": 646.0,
+        "y": 431.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            548,
+            453
+          ],
+          [
+            548,
+            400
+          ],
+          [
+            634,
+            400
+          ],
+          [
+            634,
+            418
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 634,
+          "y": 418,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-50",
+      "lotNumber": "L5-50",
+      "name": "AKAUNTAN",
+      "category": "Jab. Kewangan (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Akauntan 3",
+      "mapShape": {
+        "type": "rect",
+        "x": 672,
+        "y": 418,
+        "width": 54,
+        "height": 26
+      },
+      "labelPos": {
+        "x": 699.0,
+        "y": 431.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            548,
+            453
+          ],
+          [
+            548,
+            400
+          ],
+          [
+            686,
+            400
+          ],
+          [
+            686,
+            418
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 686,
+          "y": 418,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-51",
+      "lotNumber": "L5-51",
+      "name": "PANTRI",
+      "category": "Kemudahan (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Pantri (West Wing)",
+      "mapShape": {
+        "type": "rect",
+        "x": 56,
+        "y": 378,
+        "width": 70,
+        "height": 34
+      },
+      "labelPos": {
+        "x": 91.0,
+        "y": 395.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            196,
+            378
+          ],
+          [
+            134,
+            378
+          ],
+          [
+            134,
+            395
+          ],
+          [
+            126,
+            395
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 126,
+          "y": 395,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-52",
+      "lotNumber": "L5-52",
+      "name": "BILIK MESYUARAT TANJUNG",
+      "category": "Bilik Mesyuarat (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Mesyuarat Tanjung",
+      "mapShape": {
+        "type": "rect",
+        "x": 140,
+        "y": 396,
+        "width": 122,
+        "height": 64
+      },
+      "labelPos": {
+        "x": 201.0,
+        "y": 428.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            422
+          ],
+          [
+            262,
+            422
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 262,
+          "y": 422,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l5-53",
+      "lotNumber": "L5-53",
+      "name": "BILIK MESYUARAT",
+      "category": "Bahagian Timur (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Mesyuarat (East Wing Mid)",
+      "mapShape": {
+        "type": "rect",
+        "x": 772,
+        "y": 412,
+        "width": 94,
+        "height": 48
+      },
+      "labelPos": {
+        "x": 819.0,
+        "y": 436.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            734,
+            453
+          ],
+          [
+            734,
+            434
+          ],
+          [
+            772,
+            434
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 772,
+          "y": 434,
+          "width": 18
+        }
+      ]
+    },
+    {
+      "id": "l5-54",
+      "lotNumber": "L5-54",
+      "name": "UTILITI",
+      "category": "Utiliti (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Utiliti (East Wing)",
+      "mapShape": {
+        "type": "rect",
+        "x": 884,
+        "y": 392,
+        "width": 62,
+        "height": 42
+      },
+      "labelPos": {
+        "x": 915.0,
+        "y": 413.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            734,
+            453
+          ],
+          [
+            734,
+            404
+          ],
+          [
+            884,
+            404
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 884,
+          "y": 404,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-55",
+      "lotNumber": "L5-55",
+      "name": "PENGARAH",
+      "category": "Bahagian Selatan-Barat (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Pejabat Pengarah (South-West North)",
+      "mapShape": {
+        "type": "rect",
+        "x": 56,
+        "y": 462,
+        "width": 50,
+        "height": 40
+      },
+      "labelPos": {
+        "x": 81.0,
+        "y": 482.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            258,
+            453
+          ],
+          [
+            258,
+            482
+          ],
+          [
+            106,
+            482
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 106,
+          "y": 482,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-56",
+      "lotNumber": "L5-56",
+      "name": "PENGARAH KANAN",
+      "category": "Bahagian Selatan-Barat (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Pejabat Pengarah Kanan (South-West)",
+      "mapShape": {
+        "type": "rect",
+        "x": 56,
+        "y": 502,
+        "width": 46,
+        "height": 72
+      },
+      "labelPos": {
+        "x": 79.0,
+        "y": 538.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            258,
+            453
+          ],
+          [
+            258,
+            496
+          ],
+          [
+            110,
+            496
+          ],
+          [
+            110,
+            510
+          ],
+          [
+            102,
+            510
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 102,
+          "y": 510,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-57",
+      "lotNumber": "L5-57",
+      "name": "SU(1)",
+      "category": "Bahagian Selatan-Barat (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik SU(1) (South-West)",
+      "mapShape": {
+        "type": "rect",
+        "x": 102,
+        "y": 514,
+        "width": 34,
+        "height": 60
+      },
+      "labelPos": {
+        "x": 119.0,
+        "y": 544.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            258,
+            453
+          ],
+          [
+            258,
+            496
+          ],
+          [
+            119,
+            496
+          ],
+          [
+            119,
+            514
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 119,
+          "y": 514,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-58",
+      "lotNumber": "L5-58",
+      "name": "PENGARAH",
+      "category": "Bahagian Selatan-Barat (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Pejabat Pengarah (South-West South)",
+      "mapShape": {
+        "type": "rect",
+        "x": 136,
+        "y": 514,
+        "width": 36,
+        "height": 60
+      },
+      "labelPos": {
+        "x": 154.0,
+        "y": 544.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            258,
+            453
+          ],
+          [
+            258,
+            496
+          ],
+          [
+            154,
+            496
+          ],
+          [
+            154,
+            514
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 154,
+          "y": 514,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-59",
+      "lotNumber": "L5-59",
+      "name": "RUANG KERJA",
+      "category": "Bahagian Selatan-Barat (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Ruang Kerja (South-West)",
+      "mapShape": {
+        "type": "polygon",
+        "points": [
+          [
+            106,
+            462
+          ],
+          [
+            320,
+            462
+          ],
+          [
+            320,
+            574
+          ],
+          [
+            172,
+            574
+          ],
+          [
+            172,
+            514
+          ],
+          [
+            106,
+            514
+          ]
+        ]
+      },
+      "labelPos": {
+        "x": 220,
+        "y": 506
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            258,
+            453
+          ],
+          [
+            258,
+            462
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 258,
+          "y": 462,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l5-60",
+      "lotNumber": "L5-60",
+      "name": "BILIK FAIL",
+      "category": "Bahagian Selatan-Barat (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Fail (South-West)",
+      "mapShape": {
+        "type": "rect",
+        "x": 320,
+        "y": 462,
+        "width": 30,
+        "height": 118
+      },
+      "labelPos": {
+        "x": 335.0,
+        "y": 520.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            258,
+            453
+          ],
+          [
+            258,
+            504
+          ],
+          [
+            320,
+            504
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 320,
+          "y": 504,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-61",
+      "lotNumber": "L5-61",
+      "name": "KPP",
+      "category": "HEP (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik KPP (HEP West)",
+      "mapShape": {
+        "type": "rect",
+        "x": 350,
+        "y": 462,
+        "width": 68,
+        "height": 36
+      },
+      "labelPos": {
+        "x": 384.0,
+        "y": 480.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            448,
+            453
+          ],
+          [
+            448,
+            484
+          ],
+          [
+            418,
+            484
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 418,
+          "y": 484,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-62",
+      "lotNumber": "L5-62",
+      "name": "SU(1)",
+      "category": "HEP (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "SU(1) Timbalan Presiden HEP",
+      "mapShape": {
+        "type": "rect",
+        "x": 350,
+        "y": 498,
+        "width": 68,
+        "height": 34
+      },
+      "labelPos": {
+        "x": 384.0,
+        "y": 515.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            448,
+            453
+          ],
+          [
+            448,
+            515
+          ],
+          [
+            418,
+            515
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 418,
+          "y": 515,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-63",
+      "lotNumber": "L5-63",
+      "name": "TIMBALAN PRESIDEN HEP",
+      "category": "Eksekutif (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "+60 3-9285 6140",
+      "image": "",
+      "description": "Pejabat Timbalan Presiden (Hal Ehwal Pelajar)",
+      "mapShape": {
+        "type": "rect",
+        "x": 350,
+        "y": 532,
+        "width": 102,
+        "height": 48
+      },
+      "labelPos": {
+        "x": 401.0,
+        "y": 556.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            448,
+            453
+          ],
+          [
+            448,
+            518
+          ],
+          [
+            426,
+            518
+          ],
+          [
+            426,
+            532
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 426,
+          "y": 532,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-64",
+      "lotNumber": "L5-64",
+      "name": "RUANG KERJA",
+      "category": "HEP (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Ruang Kerja (HEP)",
+      "mapShape": {
+        "type": "rect",
+        "x": 418,
+        "y": 462,
+        "width": 106,
+        "height": 70
+      },
+      "labelPos": {
+        "x": 471.0,
+        "y": 497.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            448,
+            453
+          ],
+          [
+            448,
+            462
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 448,
+          "y": 462,
+          "width": 20
+        }
+      ]
+    },
+    {
+      "id": "l5-65",
+      "lotNumber": "L5-65",
+      "name": "BILIK BINCANG",
+      "category": "HEP (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Bincang (HEP)",
+      "mapShape": {
+        "type": "rect",
+        "x": 452,
+        "y": 532,
+        "width": 72,
+        "height": 48
+      },
+      "labelPos": {
+        "x": 488.0,
+        "y": 556.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            448,
+            453
+          ],
+          [
+            448,
+            518
+          ],
+          [
+            488,
+            518
+          ],
+          [
+            488,
+            532
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 488,
+          "y": 532,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-66",
+      "lotNumber": "L5-66",
+      "name": "KPP",
+      "category": "HEP (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik KPP (HEP East 1)",
+      "mapShape": {
+        "type": "rect",
+        "x": 524,
+        "y": 462,
+        "width": 46,
+        "height": 42
+      },
+      "labelPos": {
+        "x": 547.0,
+        "y": 483.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            448,
+            453
+          ],
+          [
+            448,
+            488
+          ],
+          [
+            524,
+            488
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 524,
+          "y": 488,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-67",
+      "lotNumber": "L5-67",
+      "name": "KPP",
+      "category": "HEP (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik KPP (HEP East 2)",
+      "mapShape": {
+        "type": "rect",
+        "x": 524,
+        "y": 504,
+        "width": 46,
+        "height": 42
+      },
+      "labelPos": {
+        "x": 547.0,
+        "y": 525.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            448,
+            453
+          ],
+          [
+            448,
+            525
+          ],
+          [
+            524,
+            525
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 524,
+          "y": 525,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-68",
+      "lotNumber": "L5-68",
+      "name": "UTILITI",
+      "category": "Utiliti (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Utiliti (South-Center West)",
+      "mapShape": {
+        "type": "rect",
+        "x": 446,
+        "y": 580,
+        "width": 54,
+        "height": 52
+      },
+      "labelPos": {
+        "x": 473.0,
+        "y": 606.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            448,
+            453
+          ],
+          [
+            448,
+            518
+          ],
+          [
+            474,
+            518
+          ],
+          [
+            474,
+            580
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 474,
+          "y": 580,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-69",
+      "lotNumber": "L5-69",
+      "name": "UTILITI",
+      "category": "Utiliti (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Utiliti (South-Center East)",
+      "mapShape": {
+        "type": "rect",
+        "x": 500,
+        "y": 580,
+        "width": 52,
+        "height": 52
+      },
+      "labelPos": {
+        "x": 526.0,
+        "y": 606.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            579,
+            453
+          ],
+          [
+            579,
+            574
+          ],
+          [
+            526,
+            574
+          ],
+          [
+            526,
+            580
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 526,
+          "y": 580,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-70",
+      "lotNumber": "L5-70",
+      "name": "KPP",
+      "category": "Akademik (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik KPP (Akademik West 1)",
+      "mapShape": {
+        "type": "rect",
+        "x": 588,
+        "y": 462,
+        "width": 42,
+        "height": 42
+      },
+      "labelPos": {
+        "x": 609.0,
+        "y": 483.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            668,
+            453
+          ],
+          [
+            668,
+            483
+          ],
+          [
+            630,
+            483
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 630,
+          "y": 483,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-71",
+      "lotNumber": "L5-71",
+      "name": "KPP",
+      "category": "Akademik (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik KPP (Akademik West 2)",
+      "mapShape": {
+        "type": "rect",
+        "x": 588,
+        "y": 504,
+        "width": 42,
+        "height": 42
+      },
+      "labelPos": {
+        "x": 609.0,
+        "y": 525.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            668,
+            453
+          ],
+          [
+            668,
+            525
+          ],
+          [
+            630,
+            525
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 630,
+          "y": 525,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-72",
+      "lotNumber": "L5-72",
+      "name": "SU(1)",
+      "category": "Akademik (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "SU(1) Timb. Presiden Akademik",
+      "mapShape": {
+        "type": "rect",
+        "x": 722,
+        "y": 498,
+        "width": 50,
+        "height": 34
+      },
+      "labelPos": {
+        "x": 747.0,
+        "y": 515.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            668,
+            453
+          ],
+          [
+            668,
+            515
+          ],
+          [
+            722,
+            515
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 722,
+          "y": 515,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-73",
+      "lotNumber": "L5-73",
+      "name": "KPP",
+      "category": "Akademik (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik KPP (Akademik Mid)",
+      "mapShape": {
+        "type": "rect",
+        "x": 772,
+        "y": 498,
+        "width": 42,
+        "height": 34
+      },
+      "labelPos": {
+        "x": 793.0,
+        "y": 515.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            668,
+            453
+          ],
+          [
+            668,
+            484
+          ],
+          [
+            793,
+            484
+          ],
+          [
+            793,
+            498
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 793,
+          "y": 498,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-74",
+      "lotNumber": "L5-74",
+      "name": "TIMB. PRESIDEN AKADEMIK",
+      "category": "Eksekutif (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "+60 3-9285 6150",
+      "image": "",
+      "description": "Pejabat Timbalan Presiden Akademik",
+      "mapShape": {
+        "type": "rect",
+        "x": 722,
+        "y": 532,
+        "width": 76,
+        "height": 52
+      },
+      "labelPos": {
+        "x": 760.0,
+        "y": 558.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            668,
+            453
+          ],
+          [
+            668,
+            515
+          ],
+          [
+            748,
+            515
+          ],
+          [
+            748,
+            532
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 748,
+          "y": 532,
+          "width": 14
+        }
+      ]
+    },
+    {
+      "id": "l5-75",
+      "lotNumber": "L5-75",
+      "name": "BILIK MESYUARAT",
+      "category": "Akademik (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik Mesyuarat (Akademik)",
+      "mapShape": {
+        "type": "rect",
+        "x": 798,
+        "y": 532,
+        "width": 66,
+        "height": 52
+      },
+      "labelPos": {
+        "x": 831.0,
+        "y": 558.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            668,
+            453
+          ],
+          [
+            668,
+            484
+          ],
+          [
+            831,
+            484
+          ],
+          [
+            831,
+            532
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 831,
+          "y": 532,
+          "width": 16
+        }
+      ]
+    },
+    {
+      "id": "l5-76",
+      "lotNumber": "L5-76",
+      "name": "KPP",
+      "category": "Akademik (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik KPP (Akademik East 1)",
+      "mapShape": {
+        "type": "rect",
+        "x": 864,
+        "y": 532,
+        "width": 40,
+        "height": 52
+      },
+      "labelPos": {
+        "x": 884.0,
+        "y": 558.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            668,
+            453
+          ],
+          [
+            668,
+            484
+          ],
+          [
+            884,
+            484
+          ],
+          [
+            884,
+            532
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 884,
+          "y": 532,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-77",
+      "lotNumber": "L5-77",
+      "name": "KPP",
+      "category": "Akademik (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Bilik KPP (Akademik East 2)",
+      "mapShape": {
+        "type": "rect",
+        "x": 904,
+        "y": 532,
+        "width": 42,
+        "height": 52
+      },
+      "labelPos": {
+        "x": 925.0,
+        "y": 558.0
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            668,
+            453
+          ],
+          [
+            668,
+            484
+          ],
+          [
+            925,
+            484
+          ],
+          [
+            925,
+            532
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 925,
+          "y": 532,
+          "width": 12
+        }
+      ]
+    },
+    {
+      "id": "l5-78",
+      "lotNumber": "L5-78",
+      "name": "RUANG KERJA",
+      "category": "Akademik (Level 5)",
+      "floor": 5,
+      "hours": "8:30 AM – 5:30 PM (Mon–Fri)",
+      "phone": "",
+      "image": "",
+      "description": "Ruang Kerja (Bahagian Akademik)",
+      "mapShape": {
+        "type": "polygon",
+        "points": [
+          [
+            630,
+            462
+          ],
+          [
+            946,
+            462
+          ],
+          [
+            946,
+            532
+          ],
+          [
+            814,
+            532
+          ],
+          [
+            814,
+            498
+          ],
+          [
+            722,
+            498
+          ],
+          [
+            722,
+            584
+          ],
+          [
+            630,
+            584
+          ]
+        ]
+      },
+      "labelPos": {
+        "x": 886,
+        "y": 496
+      },
+      "waypoints": {
+        "4": [
+          [
+            232,
+            336
+          ],
+          [
+            196,
+            336
+          ]
+        ],
+        "5": [
+          [
+            196,
+            336
+          ],
+          [
+            270,
+            336
+          ],
+          [
+            270,
+            453
+          ],
+          [
+            668,
+            453
+          ],
+          [
+            668,
+            462
+          ]
+        ]
+      },
+      "doors": [
+        {
+          "x": 668,
+          "y": 462,
+          "width": 20
+        },
+        {
+          "x": 884,
+          "y": 462,
+          "width": 16
+        }
+      ]
+    }
+  ]
+}
