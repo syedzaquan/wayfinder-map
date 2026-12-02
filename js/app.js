@@ -1,21 +1,10 @@
 const SVG_NS = "http://www.w3.org/2000/svg";
 const IDLE_TIMEOUT_MS = 60_000;
 
-const CATEGORY_GROUPS = [
-  { id: "all", label: "All" },
-  { id: "meeting", label: "Dewan & Mesyuarat", match: /dewan|mesyuarat|banquet|bincang/i },
-  { id: "exec", label: "Eksekutif", match: /eksekutif|pengerusi|ceo|chief|presiden|pengarah|cfo/i },
-  { id: "admin", label: "Kewangan & Admin", match: /kewangan|sumber manusia|jppa|audit|kaunter|akauntan/i },
-  { id: "facility", label: "Surau & Kemudahan", match: /surau|kemudahan|gym|lounge|pantri/i },
-  { id: "ops", label: "IT & Operasi", match: /it|jtm|igu|media|spp|operasi|studio|pabx|cetak/i },
-  { id: "storage", label: "Stor & Utiliti", match: /stor|utiliti|fail/i },
-];
-
 const state = {
   data: null,
   activeMapFloor: 4,
   filterFloor: "all",
-  filterCategory: "all",
   searchQuery: "",
   selectedLotId: null,
   zoom: 1,
@@ -35,7 +24,6 @@ const els = {
   searchInput: document.getElementById("search-input"),
   clearSearchBtn: document.getElementById("clear-search-btn"),
   floorFilter: document.getElementById("floor-filter"),
-  categoryChips: document.getElementById("category-chips"),
   resultsCount: document.getElementById("results-count"),
   lotList: document.getElementById("lot-list"),
   lotDetail: document.getElementById("lot-detail"),
@@ -89,7 +77,6 @@ async function init() {
     state.data = await res.json();
     state.activeMapFloor = state.data.kioskFloor || state.data.floors?.[0]?.id || 4;
     buildFloorControls();
-    buildCategoryChips();
 
     // support deep-linking (?end=l4-10)
     const params = new URLSearchParams(window.location.search);
@@ -143,23 +130,6 @@ function buildFloorControls() {
       renderDirectionsSteps();
     });
     els.floorSwitcher.appendChild(tab);
-  });
-}
-
-function buildCategoryChips() {
-  els.categoryChips.innerHTML = "";
-  CATEGORY_GROUPS.forEach((cat) => {
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.dataset.category = cat.id;
-    btn.textContent = cat.label;
-    btn.className =
-      "cat-chip shrink-0 rounded-full border px-3 py-1 text-[11px] font-semibold transition active:scale-95";
-    btn.addEventListener("click", () => {
-      state.filterCategory = cat.id;
-      render();
-    });
-    els.categoryChips.appendChild(btn);
   });
 }
 
@@ -267,7 +237,6 @@ function setTransform(zoom, panX, panY) {
 function resetKiosk() {
   state.searchQuery = "";
   state.filterFloor = "all";
-  state.filterCategory = "all";
   state.selectedLotId = null;
   state.activeMapFloor = state.data?.kioskFloor || 4;
   els.searchInput.value = "";
@@ -315,15 +284,9 @@ function getZoneClass(lot) {
 function getFilteredLots() {
   if (!state.data) return [];
   const q = state.searchQuery.toLowerCase();
-  const activeCat = CATEGORY_GROUPS.find((c) => c.id === state.filterCategory);
 
   return state.data.lots.filter((lot) => {
     if (state.filterFloor !== "all" && lot.floor !== Number(state.filterFloor)) return false;
-
-    if (activeCat && activeCat.match) {
-      const hay = `${lot.name} ${lot.category || ""} ${lot.description || ""}`;
-      if (!activeCat.match.test(hay)) return false;
-    }
 
     if (!q) return true;
     return (
@@ -360,15 +323,6 @@ function renderFilters() {
       active
         ? "border-slate-900 bg-slate-900 text-white shadow-sm"
         : "border-slate-200 bg-slate-50 text-slate-600 hover:border-slate-300 hover:bg-slate-100"
-    }`;
-  });
-
-  els.categoryChips.querySelectorAll(".cat-chip").forEach((chip) => {
-    const active = chip.dataset.category === state.filterCategory;
-    chip.className = `cat-chip shrink-0 rounded-full border px-3 py-1 text-[11px] font-semibold transition active:scale-95 ${
-      active
-        ? "border-blue-600 bg-blue-600 text-white shadow-sm"
-        : "border-slate-200 bg-white text-slate-600 hover:border-blue-300 hover:text-blue-600"
     }`;
   });
 }
